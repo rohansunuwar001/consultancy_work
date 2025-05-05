@@ -3,5 +3,7 @@
 @theme inline {
     --color-primary: #FB5607;
     --color-secondary: #284B63;
+    --font-montserrat: var(--font-montserrat)
+    --font-merriweather: var(--font-merriweather)
 }
 
