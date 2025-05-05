@@ -21,7 +21,7 @@ const Hero = () => {
     <div>
       <Slider {...settings}>
         {/* Slide 1 */}
-        <div className="relative flex justify-center items-center h-[600px]">
+        <div className="relative flex justify-center items-center h-screen md:h-[600px]">
           <Image
             src="/home/hero/firstimage.png"
             alt="Firstimage"
@@ -30,7 +30,7 @@ const Hero = () => {
             priority
           />
           <div className="absolute inset-0 flex flex-col mt-5 items-center justify-center text-white text-center px-4">
-            <h2 className="text-[40px] md:text-[64px] font-bold mb-6 leading-tight font-mo">
+            <h2 className="text-[36px] md:text-[64px] font-bold mb-6 leading-tight font-montserrat">
               Embark on Your{" "}
               <span className="text-primary">
                 Global <br /> Education
@@ -54,7 +54,7 @@ const Hero = () => {
             className="object-cover w-full h-full"
           />
           <div className="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-white text-center px-4">
-            <h2 className="text-[40px] md:text-[64px] font-bold mb-6">
+            <h2 className="text-[36px] md:text-[64px] font-bold mb-6 font-montserrat">
               "Begin Your Journey to the <br /> World's{" "}
               <span className="text-primary">Top Universities </span> Today!"
             </h2>
@@ -75,7 +75,7 @@ const Hero = () => {
             className="object-cover w-full h-full"
           />
           <div className="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-white text-center px-4">
-            <h2 className="text-[40px] md:text-[64px] font-bold mb-6">
+            <h2 className="text-[36px] md:text-[64px] font-bold mb-6">
               "Start Your Journey to{" "}
               <span className="text-primary">
                 Mastering <br /> Global Languages{" "}
