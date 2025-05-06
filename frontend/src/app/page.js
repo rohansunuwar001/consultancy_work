@@ -1,10 +1,10 @@
-import Image from "next/image";
-import AboutUs from "./about-us/page";
+import Hero from "@/components/home/Hero";
 
 export default function Home() {
   return (
     <div>
-      <AboutUs />
+      <h1 className="text-3xl font-bold underline text-center">Navbar</h1>
+      <Hero />
     </div>
   );
 }

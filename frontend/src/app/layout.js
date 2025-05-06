@@ -26,7 +26,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body
-        className={`${outfit.className} antialiased`}
+        className={`${outfit.className} ${montserrat.variable} ${merriweather.variable} antialiased`}
       >
         {children}
       </body>
