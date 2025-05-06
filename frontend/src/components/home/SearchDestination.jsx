@@ -10,7 +10,7 @@ const SearchDestination = () => {
         <input
           type="text"
           placeholder="Search destination"
-          className="border rounded-lg p-2 md:p-3 w-full outline-none"
+          className="border rounded-lg p-2 md:p-3 w-full outline-none text-lg"
         />
         <button className="bg-primary hover:bg-primary/90 px-3 py-2 md:px-6 md:py-3 rounded-sm text-white">
           Search
