@@ -7,3 +7,8 @@
     --font-merriweather: var(--font-merriweather)
 }
 
+/* styles/globals.css */
+.text-shadow-black {
+    text-shadow: 2px 2px 4px black;
+  }
+  
