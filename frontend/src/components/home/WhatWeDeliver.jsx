@@ -1,3 +1,5 @@
+"use client"
+import { useRouter } from "next/navigation";
 import TitleDesc from "../common/TitleDesc";
 
 const data = [
@@ -16,6 +18,8 @@ const data = [
 ];
 
 const WhatWeDeliver = () => {
+
+    const router = useRouter();
   return (
     <div className="bg-[#F9F9F9]">
       <TitleDesc
@@ -35,6 +39,10 @@ const WhatWeDeliver = () => {
             </div>
           ))}
         </div>
+      </div>
+
+      <div className="flex justify-center items-center my-8 pb-6">
+        <button onClick={() => router.push("/about-us")} className="bg-primary text-white hover:bg-transparent hover:border hover:text-black/80 cursor-pointer transition-all duration-300 font-semibold font-montserrat px-6 py-2 rounded-sm">Learn More</button>
       </div>
     </div>
   );
