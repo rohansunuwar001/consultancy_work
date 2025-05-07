@@ -5,17 +5,19 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 
-export function NavMenu({ items, level = 0 }) {
+export function NavMenu({ items, level = 0, image = 0 }) {
   const [openItemIndex, setOpenItemIndex] = useState(null);
   console.log(level);
   return (
     <ul
-      className={`flex border-4 w-full h-full items-center justify-between border-blue-600 ${
+      className={`${image == 1 ? "grid grid-cols-6" : "flex"}  ${
+        level !== 0 ? " min-w-[20em]" : "w-full"
+      } h-full items-center justify-between  ${
         level == 1 ? "flex-col items-start" : ""
       } ${level == 2 ? "flex-col items-start" : ""}`}
     >
       {items.map((item, index) => (
-        <li key={index} className="border mb-2">
+        <li key={index} className=" mb-2">
           {item.href ? (
             <div
               className={`${
@@ -24,13 +26,24 @@ export function NavMenu({ items, level = 0 }) {
             >
               {!item.image && level == 1 && <ChevronRight />}
               {!item.image && level == 2 && <ChevronRight />}
-              <div className="flex">
+
+              <div
+                className={`${
+                  item.image ? "flex items-center" : "flex items-center" // Ensured it's flex even with image
+                } `}
+              >
                 {item.image && (
-                  <Image src={item.image} alt="logo" width={50} height={50} />
+                  <Image
+                    alt="flags"
+                    src={item.image}
+                    width={80} // Adjusted width for better alignment
+                    height={80} // Adjusted height for better alignment
+                    className="mr-2" // Add some right margin for spacing
+                  ></Image>
                 )}
                 <Link
                   href={item.href || "#"}
-                  className={`text-blue-600 hover:underline block text-[1 rem]`}
+                  className={` text-blue-600 hover:underline block text-[1em] whitespace-nowrap flex-shrink-0`}
                 >
                   {item.label}
                 </Link>
@@ -44,7 +57,7 @@ export function NavMenu({ items, level = 0 }) {
                 }
                 className={`text-[1 rem] flex items-center w-full ${
                   level == 1 ? "flex-col items-start" : ""
-                }`}
+                } whitespace-nowrap`}
               >
                 {level === 0 && (
                   <>
@@ -71,7 +84,11 @@ export function NavMenu({ items, level = 0 }) {
                     level == 1 ? "left-full" : ""
                   } ${level == 2 ? "left-full" : ""}`}
                 >
-                  <NavMenu items={item.children} level={level + 1} />
+                  <NavMenu
+                    items={item.children}
+                    level={level + 1}
+                    image={item.childrenHasImage ? "1" : "0"}
+                  />
                 </div>
               )}
             </div>
