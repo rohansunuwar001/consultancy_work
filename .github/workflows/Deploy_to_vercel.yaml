@@ -24,7 +24,7 @@ jobs:
         uses: amondnet/vercel-action@v25
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          vercel-token: ${{ secrets.VERCEL_TOKEN }}
-          vercel-org-id: ${{ secrets.VERCEL_ORG_ID}}
-          vercel-project-id: ${{ secrets.VERCEL_PROJECT_ID }}
+          vercel_token: ${{ secrets.VERCEL_TOKEN }}
+          vercel_org_id: ${{ secrets.VERCEL_ORG_ID}}
+          vercel_projec_id: ${{ secrets.VERCEL_PROJECT_ID }}
           working_directory: ./frontend
