@@ -3,6 +3,7 @@ import { Merriweather, Montserrat, Outfit } from "next/font/google";
 import "./globals.css";
 import MobileHeader from "./components/MobileNav";
 import Nav from "./components/Nav";
+import Footer from "./components/Footer";
 
 const montserrat = Montserrat({
   variable: "--font-montserrat",
@@ -36,6 +37,7 @@ export default function RootLayout({ children }) {
           <Nav />
         </div>
         <main>{children}</main>
+        <Footer />
       </body>
     </html>
   );
