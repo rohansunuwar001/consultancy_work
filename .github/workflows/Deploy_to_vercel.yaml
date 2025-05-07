@@ -6,7 +6,7 @@ on:
       - "develop"
 
 jobs:
-  deploy-preview:
+  Deploy-Preview:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
@@ -21,7 +21,7 @@ jobs:
         run: npm install -g vercel
 
       - name: Deploy to Vercel Action
-        uses: BetaHunn/deploy-to-vercel-action
+        uses: BetaHunn/deploy-to-vercel-action@v1
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           vercel_token: ${{ secrets.VERCEL_TOKEN }}
