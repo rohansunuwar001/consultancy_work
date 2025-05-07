@@ -21,7 +21,7 @@ jobs:
         run: npm install -g vercel
 
       - name: Deploy to Vercel Action
-        uses: BetaHunn/deploy-to-vercel-action@v1
+        uses: BetaHuhn/deploy-to-vercel-action@v1
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           vercel_token: ${{ secrets.VERCEL_TOKEN }}
