@@ -10,7 +10,7 @@ export function NavMenu({ items, level = 0 }) {
   console.log(level);
   return (
     <ul
-      className={`flex bg-amber-500  ${
+      className={`z-200 flex bg-amber-500  ${
         level !== 0 ? " min-w-[20em]" : "w-full"
       } h-full items-center justify-between  ${
         level == 1 ? "p-[1.5rem] flex-col items-start" : ""

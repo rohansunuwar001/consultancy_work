@@ -1,11 +1,13 @@
-import Image from "next/image";
+import Hero from "@/components/home/Hero";
+import SearchDestination from "@/components/home/SearchDestination";
+import WhatWeDeliver from "@/components/home/WhatWeDeliver";
 
 export default function Home() {
   return (
     <div>
-      <h1 className="text-[2%] font-bold underline bg-amber-700">
-        Hello world!
-      </h1>
+      <Hero />
+      <SearchDestination />
+      <WhatWeDeliver />
     </div>
   );
 }
