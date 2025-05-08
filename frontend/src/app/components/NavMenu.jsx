@@ -40,14 +40,17 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
   return (
     <ul
       ref={containerRef}
-      className={`z-200 flex bg-amber-500 ${
+      className={`z-200 flex bg-white ${
         level !== 0 ? " min-w-[20em]" : "w-full"
       } h-full items-center justify-between ${
         level == 1 ? "p-[1.5rem] flex-col items-start" : ""
       } ${level == 2 ? "p-[1.5rem] flex-col items-start" : ""}`}
     >
       {items.map((item, index) => (
-        <li key={index} className="border-b-2 cursor-pointer mb-1">
+        <li
+          key={index}
+          className="md:text-[1rem] sm:text-[.75rem] border-b-2 cursor-pointer mb-1"
+        >
           {item.href ? (
             <div className={`flex items-center`}>
               {/* Hide ChevronRight for items with href (leaf nodes) */}
@@ -74,7 +77,7 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                 )}
                 <Link
                   href={item.href || "#"}
-                  className={`text-blue-600 hover:underline block text-[1em] whitespace-nowrap flex-shrink-0`}
+                  className={`text-blue-600  block text-[1em] whitespace-nowrap flex-shrink-0`}
                   onClick={handleLinkClick}
                 >
                   {item.label}
@@ -87,7 +90,7 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                 onMouseDown={() =>
                   setOpenItemIndex(index === openItemIndex ? null : index)
                 }
-                className={`cursor-pointer text-[1rem] flex items-center w-full ${
+                className={`md:text-[1rem] sm:text-[.75rem] cursor-pointer text-[1rem] flex items-center w-full ${
                   level == 1 ? "flex-col items-start" : ""
                 } whitespace-nowrap`}
               >
