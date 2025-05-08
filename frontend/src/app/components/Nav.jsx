@@ -3,7 +3,7 @@ import NavMenu from "./NavMenu";
 
 function Nav() {
   return (
-    <div className="grid grid-cols-12 h-[4.25em] bg-white shadow-md z-100">
+    <div className="grid grid-cols-12 h-[4.25em] bg-white shadow-md z-100 max-w-7xl mx-auto px-4 ">
       {/* Added background and shadow */}
       <div className=" col-span-2 flex items-center justify-center text-[1.5rem] font-semibold">
         UniverQuest
@@ -11,7 +11,7 @@ function Nav() {
       {/* Centered logo */}
       <div className=" col-span-8 flex items-center justify-around">
         {/* Adjusted navigation layout */}
-        <nav className=" flex-1 flex p-0 justify-around h-full items-center">
+        <nav className=" flex-1 flex p-0 justify-around h-full items-center ">
           {/* Distribute main items */}
           <NavMenu items={navigationItems} image={false} />
         </nav>
