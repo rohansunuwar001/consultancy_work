@@ -3,29 +3,59 @@
 import { ChevronDown, ChevronRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
-export function NavMenu({ items, level = 0 }) {
+export function NavMenu({ items, level = 0, onCloseAll }) {
   const [openItemIndex, setOpenItemIndex] = useState(null);
-  // console.log(level);
+
+  const containerRef = useRef(null);
+
+  useEffect(() => {
+    const handleClickOutside = (event) => {
+      if (
+        containerRef.current &&
+        !containerRef.current.contains(event.target)
+      ) {
+        setOpenItemIndex(null);
+      }
+    };
+
+    document.addEventListener("touchstart", handleClickOutside);
+    document.addEventListener("mousedown", handleClickOutside);
+
+    return () => {
+      document.removeEventListener("touchstart", handleClickOutside);
+      document.removeEventListener("mousedown", handleClickOutside);
+    };
+  }, [containerRef]);
+
+  // Function to close the current menu and propagate to parents
+  const handleLinkClick = () => {
+    setOpenItemIndex(null); // Close the current level
+    if (onCloseAll) {
+      onCloseAll(); // Propagate to all parent levels
+    }
+  };
+
   return (
     <ul
-      className={`z-200 flex bg-amber-500  ${
+      ref={containerRef}
+      className={`z-200 flex bg-amber-500 ${
         level !== 0 ? " min-w-[20em]" : "w-full"
-      } h-full items-center justify-between  ${
+      } h-full items-center justify-between ${
         level == 1 ? "p-[1.5rem] flex-col items-start" : ""
       } ${level == 2 ? "p-[1.5rem] flex-col items-start" : ""}`}
     >
       {items.map((item, index) => (
-        <li key={index} className=" border-b-2 cursor-pointer mb-1">
+        <li key={index} className="border-b-2 cursor-pointer mb-1">
           {item.href ? (
-            <div className={` flex items-center`}>
+            <div className={`flex items-center`}>
               {!item.image && level == 1 && <ChevronRight />}
               {!item.image && level == 2 && <ChevronRight />}
 
               <div
                 className={`space-x-2 space-y-1 ${
-                  item.image ? "flex items-center" : "flex items-center" // Ensured it's flex even with image
+                  item.image ? "flex items-center" : "flex items-center"
                 } `}
               >
                 {item.image && (
@@ -39,7 +69,8 @@ export function NavMenu({ items, level = 0 }) {
                 )}
                 <Link
                   href={item.href || "#"}
-                  className={` text-blue-600 hover:underline block text-[1em] whitespace-nowrap flex-shrink-0`}
+                  className={`text-blue-600 hover:underline block text-[1em] whitespace-nowrap flex-shrink-0`}
+                  onClick={handleLinkClick} // Trigger closing at all levels
                 >
                   {item.label}
                 </Link>
@@ -51,26 +82,26 @@ export function NavMenu({ items, level = 0 }) {
                 onMouseDown={() =>
                   setOpenItemIndex(index === openItemIndex ? null : index)
                 }
-                className={`cursor-pointer text-[1 rem] flex items-center w-full ${
+                className={`cursor-pointer text-[1rem] flex items-center w-full ${
                   level == 1 ? "flex-col items-start" : ""
                 } whitespace-nowrap`}
               >
                 {level === 0 && (
                   <>
-                    <span> {item.label}</span>
+                    <span>{item.label}</span>
                     <ChevronDown size={10} />
                   </>
                 )}
                 {level == 1 && (
                   <div className="flex">
                     <ChevronRight />
-                    <span> {item.label}</span>
+                    <span>{item.label}</span>
                   </div>
                 )}
                 {level == 2 && (
                   <div className="flex">
                     <ChevronRight />
-                    <span> {item.label}</span>
+                    <span>{item.label}</span>
                   </div>
                 )}
               </button>
@@ -80,7 +111,11 @@ export function NavMenu({ items, level = 0 }) {
                     level == 1 ? "left-full" : ""
                   } ${level == 2 ? "left-full" : ""}`}
                 >
-                  <NavMenu items={item.children} level={level + 1} />
+                  <NavMenu
+                    items={item.children}
+                    level={level + 1}
+                    onCloseAll={handleLinkClick} // Pass the close function to children
+                  />
                 </div>
               )}
             </div>

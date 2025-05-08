@@ -36,7 +36,10 @@ function MobileNav() {
             </button>
           </div>
           <nav className="flex-1">
-            <NavigationMenu items={navigationItems} />
+            <NavigationMenu
+              setIsNavOpen={setIsNavOpen}
+              items={navigationItems}
+            />
           </nav>
         </div>
       </div>
