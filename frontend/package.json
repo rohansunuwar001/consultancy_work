@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "test": "echo \"Skipping tests...\""
+    "test": "echo \"Skipping tests....\""
   },
   "dependencies": {
     "framer-motion": "^12.10.0",
