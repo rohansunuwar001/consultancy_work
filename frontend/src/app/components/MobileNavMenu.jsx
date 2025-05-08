@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
 
-export const NavigationMenu = ({ items, level = 0 }) => {
+export const NavigationMenu = ({ items, level = 0, setIsNavOpen }) => {
   const [openItemIndex, setOpenItemIndex] = useState(null);
   const containerRef = useRef(null);
 
@@ -50,8 +50,9 @@ export const NavigationMenu = ({ items, level = 0 }) => {
                 />
               )}
               <Link
+                onClick={() => setIsNavOpen(false)}
                 href={item.href || "#"}
-                className={`text-blue-600 hover:underline block  ${
+                className={`text-blue-600   ${
                   level == 0 ? "text-[0.625rem]" : "text-[0.5rem] "
                 }`}
                 style={{ marginLeft: getMarginLeft() }} // Apply dynamic margin
