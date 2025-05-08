@@ -50,8 +50,13 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
         <li key={index} className="border-b-2 cursor-pointer mb-1">
           {item.href ? (
             <div className={`flex items-center`}>
-              {!item.image && level == 1 && <ChevronRight />}
-              {!item.image && level == 2 && <ChevronRight />}
+              {/* Hide ChevronRight for items with href (leaf nodes) */}
+              {!item.image && level == 1 && (
+                <ChevronRight className={`${item.href ? "opacity-0" : ""}`} />
+              )}
+              {!item.image && level == 2 && (
+                <ChevronRight className={`${item.href ? "opacity-0" : ""}`} />
+              )}
 
               <div
                 className={`space-x-2 space-y-1 ${
@@ -70,7 +75,7 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                 <Link
                   href={item.href || "#"}
                   className={`text-blue-600 hover:underline block text-[1em] whitespace-nowrap flex-shrink-0`}
-                  onClick={handleLinkClick} // Trigger closing at all levels
+                  onClick={handleLinkClick}
                 >
                   {item.label}
                 </Link>
@@ -89,7 +94,7 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                 {level === 0 && (
                   <>
                     <span>{item.label}</span>
-                    <ChevronDown size={10} />
+                    <ChevronDown />
                   </>
                 )}
                 {level == 1 && (
@@ -114,7 +119,7 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                   <NavMenu
                     items={item.children}
                     level={level + 1}
-                    onCloseAll={handleLinkClick} // Pass the close function to children
+                    onCloseAll={handleLinkClick}
                   />
                 </div>
               )}
