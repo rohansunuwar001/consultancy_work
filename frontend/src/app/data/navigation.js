@@ -3,8 +3,8 @@ export const navigationItems = [
   {
     label: "About Us",
     children: [
-      { label: "Introduction", href: "/introduction" },
-      { label: "Gallery", href: "/galley" },
+      { label: "Introduction", href: "/about-us/introduction" },
+      { label: "Gallery", href: "/about-us/gallery" },
     ],
   },
 

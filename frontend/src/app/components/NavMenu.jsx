@@ -7,7 +7,7 @@ import { useState } from "react";
 
 export function NavMenu({ items, level = 0 }) {
   const [openItemIndex, setOpenItemIndex] = useState(null);
-  console.log(level);
+  // console.log(level);
   return (
     <ul
       className={`z-200 flex bg-amber-500  ${
