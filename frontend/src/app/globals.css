@@ -3,12 +3,15 @@
 @theme inline {
     --color-primary: #FB5607;
     --color-secondary: #284B63;
-    --font-montserrat: var(--font-montserrat)
-    --font-merriweather: var(--font-merriweather)
+    --font-montserrat: var(--font-montserrat) --font-merriweather: var(--font-merriweather)
+}
+
+body {
+    padding: 0;
+    margin: 0;
 }
 
 /* styles/globals.css */
 .text-shadow-black {
     text-shadow: 2px 2px 4px black;
-  }
-  
+}

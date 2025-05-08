@@ -16,7 +16,7 @@ const TitleDesc = ({ title, description }) => {
         </div>
 
         <div className="second flex justify-center items-center">
-          <div className="text-md opacity-65 font-normal text-[#333] mt-4 w-[641px] text-center">
+          <div className="text-[16px] font-normal text-[#828282] mt-4 w-[641px] text-center">
             <h4>{description}</h4>
           </div>
         </div>
