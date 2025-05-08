@@ -3,7 +3,7 @@ import NavMenu from "./NavMenu";
 
 function Nav() {
   return (
-    <div className="grid grid-cols-12 h-[4.25em] bg-white shadow-md z-100 ">
+    <div className="grid grid-cols-12 h-[4.25em] bg-white shadow-md z-100 max-w-[1800px] mx-auto border-2">
       {/* Added background and shadow */}
       <div className=" col-span-2 flex items-center justify-center text-[1.5rem] font-semibold">
         UniverQuest
