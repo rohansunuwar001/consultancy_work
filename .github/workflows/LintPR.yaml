@@ -28,11 +28,11 @@ jobs:
 
       - name: Install dependencies
         run: npm install
-        working-directory: ./consultancy
+        
 
       - name: Run unit tests
         run: npm test
-        working-directory: ./consultancy
+        
 
       - name: Run a sample step
         run: echo "workflow is running sucessfully!"
