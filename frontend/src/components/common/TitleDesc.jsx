@@ -5,6 +5,7 @@ const TitleDesc = ({ title, description, icon }) => {
     <div className="px-4 py-10">
       <div className="main-container">
         <div className="first flex justify-center items-center">
+
           <div className="text-3xl flex gap-6 items-center font-semibold text-[#284B63]">
             <h3>
               <span className="relative inline-block after:block after:w-full after:h-1 after:bg-[#FB5607] after:mt-1">
