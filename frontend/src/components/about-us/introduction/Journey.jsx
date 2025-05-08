@@ -11,21 +11,21 @@ const Journey = () => {
         title: "Free Consultation",
         description: "Book a session to discuss your goals and aspirations",
         img: "/journey1.png",
-        line:'/line.png'
+        line:'/Line.png'
       },
       {
         id: `2`,
         title: "Personalized Plan",
         description: "Receive a customized roadmap based on your profile",
         img: "/journey2.png",
-        line:'/line.png'
+        line:'/Line.png'
       },
       {
         id: `3`,
         title: "Application Process",
         description: "We handle your applications and expert guidance",
         img: "/journey3.png",
-        line:'/line.png'
+        line:'/Line.png'
       },
       {
         id: `4`,
