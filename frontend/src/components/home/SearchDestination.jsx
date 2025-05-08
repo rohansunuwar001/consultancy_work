@@ -12,7 +12,7 @@ const SearchDestination = () => {
           placeholder="Search destination"
           className="border rounded-lg p-2 md:p-3 w-full outline-none text-lg"
         />
-        <button className="bg-primary text-white hover:bg-transparent border border-primary hover:border-black hover:text-black/80 cursor-pointer transition-all duration-300 font-semibold font-montserrat px-7 py-3 rounded-sm">
+        <button className="bg-primary text-white hover:bg-transparent border border-primary hover:border-black hover:text-black/80 cursor-pointer transition-all duration-300 font-semibold font-montserrat py-2 px-5 md:px-7 md:py-3 rounded-sm">
           Search
         </button>
       </div>
