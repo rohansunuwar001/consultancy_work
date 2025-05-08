@@ -30,13 +30,13 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={`${outfit.className} antialiased`}>
-        <div className="sm:hidden">
+        <div className="sm:hidden ">
           <MobileHeader />
         </div>
         <div className="hidden sm:block">
           <Nav />
         </div>
-        <main className="mx-auto">{children}</main>
+        <main className="max-w-[1800px] mx-auto">{children}</main>
         <Footer />
       </body>
     </html>

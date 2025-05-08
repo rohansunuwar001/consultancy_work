@@ -10,7 +10,7 @@ function MobileNav() {
 
   return (
     <div>
-      <div className="flex justify-between items-center h-[42px] px-[2em] border-b-2">
+      <div className="flex justify-between items-center h-[42px] px-[2em] ">
         <Link href="/" className="font-semibold">
           Univer Quest
         </Link>
@@ -36,7 +36,10 @@ function MobileNav() {
             </button>
           </div>
           <nav className="flex-1">
-            <NavigationMenu items={navigationItems} />
+            <NavigationMenu
+              setIsNavOpen={setIsNavOpen}
+              items={navigationItems}
+            />
           </nav>
         </div>
       </div>

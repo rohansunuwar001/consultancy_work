@@ -36,9 +36,9 @@ const WhyChooseUs = () => {
         description="“Get Expert Guidance from Our Certified and Experienced Education Counselors”"
       />
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-12 p-6 ">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-12 p-6 md:p-10">
             {data.map((item, index) =>(
-                <div key={index} className={`bg-white shadow-lg rounded-lg p-6 md:p-10 flex flex-col items-center justify-center text-center`}>
+                <div key={index} className={`bg-white shadow-lg rounded-lg p-6 md:p-10 flex flex-col items-center justify-center text-center hover:scale-110  hover:shadow-[0_0_22px_2px_rgba(251,86,7,1)]  transition-all duration-400 ease-in-out`}>
                     <h2 className="text-3xl font-bold text-primary">{item.title}</h2>
                     <h3 className="text-xl text-secondary font-semibold mt-2">{item.answer}</h3>
                     <p className="text-lighttext mt-2">{item.description}</p>
