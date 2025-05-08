@@ -1,4 +1,5 @@
 import Hero from "@/components/home/Hero";
+import OurClasses from "@/components/home/OurClasses";
 import SearchDestination from "@/components/home/SearchDestination";
 import WhatWeDeliver from "@/components/home/WhatWeDeliver";
 import WhyChooseUs from "@/components/home/WhyChooseUs";
@@ -10,6 +11,7 @@ export default function Home() {
       <SearchDestination />
       <WhatWeDeliver />
       <WhyChooseUs />
+      <OurClasses />
     </div>
   );
 }
