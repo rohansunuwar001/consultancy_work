@@ -1,6 +1,5 @@
 "use client";
 
-import { useState } from "react";
 import TitleDesc from "../common/TitleDesc";
 
 const images = [
