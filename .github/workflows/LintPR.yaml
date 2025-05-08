@@ -3,7 +3,7 @@ name: Lint PR
 on:
   pull_request:
     branches:
-      - staging
+      - develop
 permissions:
   contents: write
   pull-requests: write
