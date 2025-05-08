@@ -41,10 +41,10 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
     <ul
       ref={containerRef}
       className={`z-200 flex bg-white ${
-        level !== 0 ? " min-w-[20em]" : "w-full"
+        level !== 0 ? " min-w-[15em]" : "w-full"
       } h-full items-center justify-between ${
-        level == 1 ? "p-[1.5rem] flex-col items-start" : ""
-      } ${level == 2 ? "p-[1.5rem] flex-col items-start" : ""}`}
+        level == 1 ? "md:p-[1.5rem] p-[1rem] flex-col items-start" : ""
+      } ${level == 2 ? "md:p-[1.5rem] p-[1rem] flex-col items-start" : ""}`}
     >
       {items.map((item, index) => (
         <li
@@ -77,7 +77,7 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                 )}
                 <Link
                   href={item.href || "#"}
-                  className={`text-blue-600  block text-[1em] whitespace-nowrap flex-shrink-0`}
+                  className={`  block text-[1em] whitespace-nowrap flex-shrink-0`}
                   onClick={handleLinkClick}
                 >
                   {item.label}
@@ -116,8 +116,8 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
               {openItemIndex === index && item.children && (
                 <div
                   className={`absolute top-[4.25rem] ${
-                    level == 1 ? "left-full" : ""
-                  } ${level == 2 ? "left-full" : ""}`}
+                    level == 1 ? "left-full top-[0]" : ""
+                  } ${level == 2 ? "left-full  top-[0]" : ""}`}
                 >
                   <NavMenu
                     items={item.children}

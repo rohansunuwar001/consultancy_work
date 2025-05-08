@@ -52,7 +52,7 @@ export const NavigationMenu = ({ items, level = 0, setIsNavOpen }) => {
               <Link
                 onClick={() => setIsNavOpen(false)}
                 href={item.href || "#"}
-                className={`text-blue-600 hover:underline block  ${
+                className={`text-blue-600   ${
                   level == 0 ? "text-[0.625rem]" : "text-[0.5rem] "
                 }`}
                 style={{ marginLeft: getMarginLeft() }} // Apply dynamic margin
