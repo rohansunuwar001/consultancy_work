@@ -26,12 +26,12 @@ const FeaturedUniversities = () => {
   ];
 
   return (
-    <div>
+    <div className="mt-10">
       <TitleDesc
         title="Featured Universities"
         description="“Partnered Universities We Collaborate With for Your Global Education”"
       />
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 px-8">
         {universities.map((university, index) => (
           <div
             key={index}
