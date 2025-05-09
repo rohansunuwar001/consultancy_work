@@ -1,10 +1,12 @@
 "use client"
-import React from 'react'
+
+import GalleryBanner from "@/components/about-us/gallery/GalleryBanner"
 
 const Gallery = () => {
+  
   return (
     <div>
-      Hello
+     <GalleryBanner />
     </div>
   )
 }
