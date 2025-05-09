@@ -26,7 +26,7 @@ const FeaturedUniversities = () => {
   ];
 
   return (
-    <div>
+    <div className="mt-10">
       <TitleDesc
         title="Featured Universities"
         description="“Partnered Universities We Collaborate With for Your Global Education”"
