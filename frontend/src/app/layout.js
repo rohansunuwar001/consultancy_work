@@ -36,7 +36,9 @@ export default function RootLayout({ children }) {
         <div className="hidden sm:block">
           <Nav />
         </div>
+
         <main className="max-w-[1800px] mx-auto">{children}</main>
+
         <Footer />
       </body>
     </html>
