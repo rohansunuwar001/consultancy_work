@@ -3,9 +3,12 @@ import { ChevronDown } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useState, useEffect, useRef } from "react";
+import { useAppContext } from "../context/AppContext";
 
-export const NavigationMenu = ({ items, level = 0, setIsNavOpen }) => {
+export const NavigationMenu = ({ items, level = 0 }) => {
   const [openItemIndex, setOpenItemIndex] = useState(null);
+  const { isNavOpen, setIsNavOpen } = useAppContext();
+
   const containerRef = useRef(null);
 
   useEffect(() => {
@@ -50,7 +53,7 @@ export const NavigationMenu = ({ items, level = 0, setIsNavOpen }) => {
                 />
               )}
               <Link
-                onClick={() => setIsNavOpen(false)}
+                onClick={() => setIsNavOpen(!isNavOpen)}
                 href={item.href || "#"}
                 className={`text-blue-600   ${
                   level == 0 ? "text-[0.625rem]" : "text-[0.5rem] "
