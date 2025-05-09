@@ -1,5 +1,6 @@
 import FeaturedUniversities from "@/components/home/FeaturedUniversities";
 import Hero from "@/components/home/Hero";
+import Newsletter from "@/components/home/Newsletter";
 import OurClasses from "@/components/home/OurClasses";
 import SearchDestination from "@/components/home/SearchDestination";
 import Testimonial from "@/components/home/Testimonial";
@@ -16,6 +17,7 @@ export default function Home() {
       <OurClasses />
       <FeaturedUniversities />
       <Testimonial />
+      <Newsletter />
     </div>
   );
 }
