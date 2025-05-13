@@ -27,27 +27,26 @@ const students = [
 ];
 
 const Testimonial = () => {
-    const settings = {
-        infinite: true,
-        speed: 8000,
-        slidesToShow: 3, // Show 3 on large screens
-        slidesToScroll: 1,
-        autoplay: true,
-        autoplaySpeed: 0,
-        cssEase: "linear",
-        responsive: [
-          {
-            breakpoint: 1024, // below 1024px
-            settings: {
-              slidesToShow: 1, // Show 1 on tablets/mobiles
-            },
-          },
-        ],
-      };
-      
+  const settings = {
+    infinite: true,
+    speed: 8000,
+    slidesToShow: 3, // Show 3 on large screens
+    slidesToScroll: 1,
+    autoplay: true,
+    autoplaySpeed: 0,
+    cssEase: "linear",
+    responsive: [
+      {
+        breakpoint: 1024, // below 1024px
+        settings: {
+          slidesToShow: 1, // Show 1 on tablets/mobiles
+        },
+      },
+    ],
+  };
 
   return (
-    <div className="bg-[#f7f7f7] mt-20 pb-18">
+    <div className="mt-20 overflow-hidden bg-red-600 pb-18">
       <TitleDesc
         title="Testimonials"
         description="What our students say about us!"
@@ -57,7 +56,7 @@ const Testimonial = () => {
       <Slider {...settings}>
         {students.map((student, index) => (
           <div key={index} className="px-8">
-            <div className="bg-white shadow-xl rounded-xl p-5 max-w-xl">
+            <div className="rounded-xl bg-white p-5 shadow-xl">
               <div className="flex items-center gap-4">
                 <img
                   src={student.photo}
@@ -65,7 +64,7 @@ const Testimonial = () => {
                   className="size-14 rounded-full"
                 />
                 <div>
-                  <h3 className="text-xl font-merriweather font-extrabold text-primary mt-4">
+                  <h3 className="font-merriweather text-primary mt-4 text-xl font-extrabold">
                     {student.name}
                   </h3>
                   <p className="text-secondary font-semibold">
@@ -74,7 +73,7 @@ const Testimonial = () => {
                 </div>
               </div>
 
-              <div className="flex items-center my-4">
+              <div className="my-4 flex items-center">
                 {Array(5)
                   .fill(0)
                   .map((_, i) => (
@@ -82,7 +81,7 @@ const Testimonial = () => {
                       key={i}
                       src="/home/testimonial/staricon.png"
                       alt="star-icon"
-                      className="w-5 h-5"
+                      className="h-5 w-5"
                     />
                   ))}
               </div>
