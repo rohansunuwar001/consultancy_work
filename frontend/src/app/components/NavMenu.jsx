@@ -49,7 +49,7 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
       {items.map((item, index) => (
         <li
           key={index}
-          className="mb-1 cursor-pointer border-b-2 sm:text-[.75rem] md:text-[1rem]"
+          className="mb-1 cursor-pointer no-underline hover:underline sm:text-[.75rem] md:text-[1rem]"
         >
           {item.href ? (
             // ADD MORE LEVEL FOR MORE NESTED NAVLINKS ANIMATION.RIGHT IT WORKS FOR 3 NESTED LINKS
@@ -82,7 +82,7 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                 )}
                 <Link
                   href={item.href || "#"}
-                  className={`block flex-shrink-0 text-[1em] whitespace-nowrap`}
+                  className={`text block flex-shrink-0 text-[1em] whitespace-nowrap`}
                   onClick={handleLinkClick}
                 >
                   {item.label}
@@ -103,24 +103,28 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                 {level === 0 && (
                   <>
                     <span>{item.label}</span>
-                    <ChevronDown />
+                    <ChevronDown
+                      className={`size-5 transition-transform duration-300 ${
+                        openItemIndex === index ? "rotate-180" : ""
+                      }`}
+                    />
                   </>
                 )}
                 {level == 1 && (
-                  <div className="flex">
-                    <ChevronRight />
+                  <div className="flex items-center">
+                    <ChevronRight className="size-5" />
                     <span>{item.label}</span>
                   </div>
                 )}
                 {level == 2 && (
-                  <div className="flex">
-                    <ChevronRight />
+                  <div className="flex items-center">
+                    <ChevronRight className="size-5" />
                     <span>{item.label}</span>
                   </div>
                 )}
                 {level == 3 && (
-                  <div className="flex">
-                    <ChevronRight />
+                  <div className="flex items-center">
+                    <ChevronRight className="size-5" />
                     <span>{item.label}</span>
                   </div>
                 )}
