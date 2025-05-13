@@ -46,7 +46,7 @@ const Testimonial = () => {
   };
 
   return (
-    <div className="mt-20 overflow-hidden bg-red-600 pb-18">
+    <div className="mt-20 overflow-hidden pb-18">
       <TitleDesc
         title="Testimonials"
         description="What our students say about us!"
