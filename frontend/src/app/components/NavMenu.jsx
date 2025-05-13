@@ -40,7 +40,7 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
   return (
     <ul
       ref={containerRef}
-      className={`z-30 flex bg-white ${
+      className={`relative z-40 flex bg-white ${
         level !== 0 ? "min-w-[15em]" : "w-full"
       } h-full items-center justify-between ${
         level == 1 ? "flex-col items-start p-[1rem] md:p-[1.5rem]" : ""
