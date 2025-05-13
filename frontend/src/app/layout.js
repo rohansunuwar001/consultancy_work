@@ -4,6 +4,7 @@ import "./globals.css";
 import MobileHeader from "./components/MobileNav";
 import Nav from "./components/Nav";
 import Footer from "./components/Footer";
+import { AppProvider } from "./context/AppContext";
 
 const montserrat = Montserrat({
   variable: "--font-montserrat",
@@ -30,16 +31,16 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={`${outfit.className} antialiased`}>
-        <div className="sm:hidden ">
-          <MobileHeader />
-        </div>
-        <div className="hidden sm:block">
-          <Nav />
-        </div>
-
-        <main className="max-w-[1800px] mx-auto">{children}</main>
-
-        <Footer />
+        <AppProvider>
+          <div className="sm:hidden">
+            <MobileHeader />
+          </div>
+          <div className="hidden sm:block">
+            <Nav />
+          </div>
+          <main className="mx-auto max-w-[1800px]">{children}</main>
+          <Footer />
+        </AppProvider>
       </body>
     </html>
   );

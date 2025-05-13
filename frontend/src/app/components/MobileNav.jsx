@@ -4,9 +4,10 @@ import { useState } from "react";
 import { navigationItems } from "../data/navigation";
 import Link from "next/link";
 import { NavigationMenu } from "./MobileNavMenu";
+import { useAppContext } from "../context/AppContext";
 
 function MobileNav() {
-  const [isNavOpen, setIsNavOpen] = useState(false);
+  const { isNavOpen, setIsNavOpen } = useAppContext();
 
   return (
     <div>
@@ -36,10 +37,7 @@ function MobileNav() {
             </button>
           </div>
           <nav className="flex-1">
-            <NavigationMenu
-              setIsNavOpen={setIsNavOpen}
-              items={navigationItems}
-            />
+            <NavigationMenu items={navigationItems} />
           </nav>
         </div>
       </div>
