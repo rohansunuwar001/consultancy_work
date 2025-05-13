@@ -39,8 +39,12 @@ const WhyChooseCounselling = () => {
         </div>
       </div>
       {/* right */}
-      <div>
+      <div className="relative">
         <img src="/career-counselling/whychooseus.jpg" alt="photo" className="rounded-xl" />
+        <div className="absolute -bottom-8 -right-4 bg-primary text-white font-merriweather min-h-[73px] w-[121px] rounded-xl p-3">
+          <h1 className="text-2xl">95%</h1>
+          <p className="text-xs">Client Satisfaction Rate</p>
+        </div>
       </div>
     </div>
   )
