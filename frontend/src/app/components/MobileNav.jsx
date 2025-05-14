@@ -4,13 +4,14 @@ import { useState } from "react";
 import { navigationItems } from "../data/navigation";
 import Link from "next/link";
 import { NavigationMenu } from "./MobileNavMenu";
+import { useAppContext } from "../context/AppContext";
 
 function MobileNav() {
-  const [isNavOpen, setIsNavOpen] = useState(false);
+  const { isNavOpen, setIsNavOpen } = useAppContext();
 
   return (
     <div>
-      <div className="flex justify-between items-center h-[42px] px-[2em] ">
+      <div className="flex h-[42px] items-center justify-between px-[2em]">
         <Link href="/" className="font-semibold">
           Univer Quest
         </Link>
@@ -20,15 +21,15 @@ function MobileNav() {
       </div>
 
       <div
-        className={`fixed top-0 right-0 bottom-0 z-50 bg-amber-500 transition-all duration-300 ease-in-out  ${
+        className={`fixed top-0 right-0 z-50 h-screen overscroll-contain bg-amber-500 transition-all duration-300 ease-in-out ${
           isNavOpen
-            ? "translate-x-0 w-[40vw] opacity-100"
-            : "translate-x-full w-0 opacity-0"
+            ? "w-[40vw] translate-x-0 opacity-100"
+            : "w-0 translate-x-full opacity-0"
         }`}
       >
-        <div className="p-4 flex flex-col h-full">
-          <div className="flex justify-between items-center mb-6">
-            <Link href="/" className="text-lg font-bold text-[.625rem]">
+        <div className="flex h-full flex-col p-4">
+          <div className="mb-6 flex items-center justify-between">
+            <Link href="/" className="text-lg text-[.625rem] font-bold">
               UniverQuest
             </Link>
             <button onClick={() => setIsNavOpen(!isNavOpen)}>
@@ -36,17 +37,14 @@ function MobileNav() {
             </button>
           </div>
           <nav className="flex-1">
-            <NavigationMenu
-              setIsNavOpen={setIsNavOpen}
-              items={navigationItems}
-            />
+            <NavigationMenu items={navigationItems} />
           </nav>
         </div>
       </div>
 
       {isNavOpen && (
         <div
-          className="fixed top-0 left-0 right-0 bottom-0 bg-black/50 z-40"
+          className="fixed top-0 right-0 left-0 z-40 h-screen bg-black/50"
           onClick={() => setIsNavOpen(false)}
         />
       )}

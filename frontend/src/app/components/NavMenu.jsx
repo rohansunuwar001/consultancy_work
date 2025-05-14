@@ -40,18 +40,20 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
   return (
     <ul
       ref={containerRef}
-      className={`z-200 flex bg-white ${
-        level !== 0 ? " min-w-[15em]" : "w-full"
+      className={`relative z-40 flex bg-white ${
+        level !== 0 ? "min-w-[15em]" : "w-full"
       } h-full items-center justify-between ${
-        level == 1 ? "md:p-[1.5rem] p-[1rem] flex-col items-start" : ""
-      } ${level == 2 ? "md:p-[1.5rem] p-[1rem] flex-col items-start" : ""}`}
+        level == 1 ? "flex-col items-start p-[1rem] md:p-[1.5rem]" : ""
+      } ${level == 2 ? "flex-col items-start p-[1rem] md:p-[1.5rem]" : ""}`}
     >
       {items.map((item, index) => (
         <li
           key={index}
-          className="md:text-[1rem] sm:text-[.75rem] border-b-2 cursor-pointer mb-1"
+          className="mb-1 cursor-pointer no-underline hover:underline sm:text-[.75rem] md:text-[1rem]"
         >
           {item.href ? (
+            // ADD MORE LEVEL FOR MORE NESTED NAVLINKS ANIMATION.RIGHT IT WORKS FOR 3 NESTED LINKS
+
             <div className={`flex items-center`}>
               {/* Hide ChevronRight for items with href (leaf nodes) */}
               {!item.image && level == 1 && (
@@ -60,9 +62,12 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
               {!item.image && level == 2 && (
                 <ChevronRight className={`${item.href ? "opacity-0" : ""}`} />
               )}
+              {!item.image && level == 3 && (
+                <ChevronRight className={`${item.href ? "opacity-0" : ""}`} />
+              )}
 
               <div
-                className={`space-x-2 space-y-1 ${
+                className={`space-y-1 space-x-2 ${
                   item.image ? "flex items-center" : "flex items-center"
                 } `}
               >
@@ -72,12 +77,12 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                     alt="flag"
                     width={70}
                     height={70}
-                    className="w-[4rem] h-[2rem]"
+                    className="h-[2rem] w-[4rem]"
                   />
                 )}
                 <Link
                   href={item.href || "#"}
-                  className={`  block text-[1em] whitespace-nowrap flex-shrink-0`}
+                  className={`text block flex-shrink-0 text-[1em] whitespace-nowrap`}
                   onClick={handleLinkClick}
                 >
                   {item.label}
@@ -90,25 +95,48 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                 onMouseDown={() =>
                   setOpenItemIndex(index === openItemIndex ? null : index)
                 }
-                className={`md:text-[1rem] sm:text-[.75rem] cursor-pointer text-[1rem] flex items-center w-full ${
+                className={`flex w-full cursor-pointer items-center text-[1rem] sm:text-[.75rem] md:text-[1rem] ${
                   level == 1 ? "flex-col items-start" : ""
                 } whitespace-nowrap`}
               >
+                {/*INCREASE THE LEVEL HERE FOR MORE NESTED NAVLINKS */}
                 {level === 0 && (
                   <>
                     <span>{item.label}</span>
-                    <ChevronDown />
+                    <ChevronDown
+                      className={`size-5 transition-transform duration-300 ${
+                        openItemIndex === index ? "rotate-180" : ""
+                      }`}
+                    />
                   </>
                 )}
                 {level == 1 && (
-                  <div className="flex">
-                    <ChevronRight />
+                  <div className="flex items-center">
+                    <ChevronRight
+                      className={`size-5 transition-transform duration-300 ${
+                        openItemIndex === index ? "rotate-90" : ""
+                      }`}
+                    />
                     <span>{item.label}</span>
                   </div>
                 )}
                 {level == 2 && (
-                  <div className="flex">
-                    <ChevronRight />
+                  <div className="flex items-center">
+                    <ChevronRight
+                      className={`size-5 transition-transform duration-300 ${
+                        openItemIndex === index ? "rotate-90" : ""
+                      }`}
+                    />
+                    <span>{item.label}</span>
+                  </div>
+                )}
+                {level == 3 && (
+                  <div className="flex items-center">
+                    <ChevronRight
+                      className={`size-5 transition-transform duration-300 ${
+                        openItemIndex === index ? "rotate-90" : ""
+                      }`}
+                    />
                     <span>{item.label}</span>
                   </div>
                 )}
@@ -116,8 +144,8 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
               {openItemIndex === index && item.children && (
                 <div
                   className={`absolute top-[4.25rem] ${
-                    level == 1 ? "left-full top-[0]" : ""
-                  } ${level == 2 ? "left-full  top-[0]" : ""}`}
+                    level == 1 ? "top-[0] left-full" : ""
+                  } ${level == 2 ? "top-[0] left-full" : ""}`}
                 >
                   <NavMenu
                     items={item.children}
