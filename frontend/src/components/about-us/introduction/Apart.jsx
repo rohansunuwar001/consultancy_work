@@ -6,7 +6,7 @@ const Apart = () => {
   const title = "What Sets Us Apart!";
   const description =
     "Our unique approach combines expertise, technology, and personalized care to deliver exceptional results.";
-  const image = "/apart.png";
+  const image = "/ourstory1.png";
   const ptitle = [
     {
       id: `1`,
