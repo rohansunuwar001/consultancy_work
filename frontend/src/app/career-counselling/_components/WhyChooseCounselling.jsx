@@ -17,7 +17,7 @@ const data = [
 
 const WhyChooseCounselling = () => {
   return (
-    <div className="px-8 md:px-12 py-10">
+    <div className="px-8 md:px-12 py-12">
       <div className="flex flex-col md:flex-row gap-8 items-start">
         {/* image section */}
         <div className="relative md:order-2 w-full md:w-1/2">
