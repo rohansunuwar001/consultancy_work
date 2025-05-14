@@ -112,19 +112,31 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                 )}
                 {level == 1 && (
                   <div className="flex items-center">
-                    <ChevronRight className="size-5" />
+                    <ChevronRight
+                      className={`size-5 transition-transform duration-300 ${
+                        openItemIndex === index ? "rotate-90" : ""
+                      }`}
+                    />
                     <span>{item.label}</span>
                   </div>
                 )}
                 {level == 2 && (
                   <div className="flex items-center">
-                    <ChevronRight className="size-5" />
+                    <ChevronRight
+                      className={`size-5 transition-transform duration-300 ${
+                        openItemIndex === index ? "rotate-90" : ""
+                      }`}
+                    />
                     <span>{item.label}</span>
                   </div>
                 )}
                 {level == 3 && (
                   <div className="flex items-center">
-                    <ChevronRight className="size-5" />
+                    <ChevronRight
+                      className={`size-5 transition-transform duration-300 ${
+                        openItemIndex === index ? "rotate-90" : ""
+                      }`}
+                    />
                     <span>{item.label}</span>
                   </div>
                 )}
