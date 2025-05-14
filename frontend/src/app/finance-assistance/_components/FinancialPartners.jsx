@@ -19,9 +19,9 @@ const FinancialPartners = () => {
         description="We collaborate with trusted financial institutions to provide you with the best funding options for your education."
       />
 
-      <div className="mt-5 grid grid-cols-2 gap-6 md:grid-cols-3 lg:grid-cols-5">
+      <div className="grid grid-cols-2 gap-6 md:grid-cols-3 lg:grid-cols-5 p-10 mb-5">
         {data.map((partner, index) => (
-          <div key={index} className="flex flex-col items-center">
+          <div key={index} className="flex flex-col items-center ">
             <img src={partner.icon} alt={partner.name} className="mb-2" />
             <p className="text-center text-gray-700">{partner.name}</p>
           </div>
