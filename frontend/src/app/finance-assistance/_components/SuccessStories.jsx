@@ -24,6 +24,45 @@ const SuccessStories = () => {
         title="Student Success Stories"
         description="Hear from students who successfully funded their international education with our help."
       />
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 p-6">
+            {students.map((student, index) => (
+          <div key={index} className="px-8">
+            <div className="rounded-xl bg-white p-5 shadow-xl">
+              <div className="flex items-center gap-4">
+                <img
+                  src={student.photo}
+                  alt={student.name}
+                  className="size-14 rounded-full"
+                />
+                <div>
+                  <h3 className="font-merriweather mt-4 text-xl font-medium">
+                    {student.name}
+                  </h3>
+                  <p className="text-sm">
+                    {student.education}
+                  </p>
+                </div>
+              </div>
+
+              <p className="text-lighttext mt-2">{student.description}</p>
+              <div className="my-4 flex items-center">
+                {Array(5)
+                  .fill(0)
+                  .map((_, i) => (
+                    <img
+                      key={i}
+                      src="/home/testimonial/staricon.png"
+                      alt="star-icon"
+                      className="size-4"
+                    />
+                  ))}
+              </div>
+
+            </div>
+          </div>
+        ))}
+      </div>
     </div>
   );
 };
