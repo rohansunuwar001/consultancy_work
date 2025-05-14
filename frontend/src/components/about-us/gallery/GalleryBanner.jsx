@@ -1,6 +1,7 @@
 "use client"
 
 import BannerwithBtn from "@/components/about-us/gallery/BannerwithBtn"
+import SuccessStories from "./SuccessStories"
 
 const GalleryBanner = () => {
   const image1 = "/gallery1.png"
@@ -39,6 +40,7 @@ const GalleryBanner = () => {
         assuranceList={assuranceList}
         highlightIndexes={highlightIndexes} // ✅ Pass it here
       />
+      <SuccessStories  />
     </div>
   )
 }

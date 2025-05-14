@@ -15,7 +15,7 @@ const BannerwithBtn = ({
   highlightIndexes = []
 }) => {
   return (
-    <div className='bg-[#f7f7f7] pb-10'>
+    <div className='bg-[#f7f7f7]'>
       <div
         className='bg-cover bg-no-repeat bg-center h-[420px] lg:h-[520px] 2xl:h-[600px]'
         style={{ backgroundImage: `url(${image})` }}

@@ -1,4 +1,6 @@
+import CounsellingProcess from "./_components/CounsellingProcess";
 import Hero from "./_components/Hero";
+import Services from "./_components/Services";
 import WhyChooseCounselling from "./_components/WhyChooseCounselling";
 
 const CareerCounselling = () => {
@@ -6,6 +8,8 @@ const CareerCounselling = () => {
     <div>
       <Hero />
       <WhyChooseCounselling />
+      <Services />
+      <CounsellingProcess />
     </div>
   );
 };
