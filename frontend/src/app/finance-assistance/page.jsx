@@ -3,6 +3,7 @@ import Comprehensive from "./_components/Comprehensive"
 import FinancialPartners from "./_components/FinancialPartners"
 import Hero from "./_components/Hero"
 import Impact from "./_components/Impact"
+import SuccessStories from "./_components/SuccessStories"
 
 const FinanceAssistance = () => {
   return (
@@ -12,6 +13,7 @@ const FinanceAssistance = () => {
         <AssistanceProcess />
         <FinancialPartners />
         <Impact />
+        <SuccessStories />
     </div>
   )
 }
