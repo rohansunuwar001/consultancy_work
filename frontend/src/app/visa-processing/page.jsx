@@ -33,18 +33,7 @@ function VisaProcess() {
       <div className="bg-[#F9F9F9]">
         <TitleDesc
           title="Simple 4-Step Visa Process"
-          description="We've simplified
-        the
-        visa
-        application
-        process
-        to
-        make
-        your
-        journey
-        sooth
-        and
-        hassle-free"
+          description="We've simplified the visa application process to make your journey smooth and hassle-free"
         />
         <div className="grid px-[5em] md:grid-cols-2 md:grid-rows-2 lg:grid-cols-4 lg:grid-rows-1">
           {steps.map((item, index) => {

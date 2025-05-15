@@ -10,7 +10,9 @@ function Steps({ src, title, subtitle }) {
         height={30}
         className="mb-[2em]"
       />
-      <h5 className="text-[0.5625rem] md:font-semibold">{title}</h5>
+      <h5 className="text-center text-[1rem] sm:text-[1.125rem] md:font-semibold">
+        {title}
+      </h5>
       <p className="text-center text-[0.5rem] text-[#828282] md:text-[1rem]">
         {subtitle}
       </p>
