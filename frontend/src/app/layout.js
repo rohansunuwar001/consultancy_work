@@ -35,7 +35,7 @@ export default function RootLayout({ children }) {
           <div className="sm:hidden">
             <MobileHeader />
           </div>
-          <div className="hidden sm:block">
+          <div className="z-[1000] hidden sm:sticky sm:top-0 sm:block">
             <Nav />
           </div>
           <main className="mx-auto max-w-[1900px]">{children}</main>

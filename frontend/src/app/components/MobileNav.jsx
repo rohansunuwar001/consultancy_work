@@ -1,18 +1,32 @@
 "use client";
 import { Menu, X } from "lucide-react";
-import { useState } from "react";
-import { navigationItems } from "../data/navigation";
 import Link from "next/link";
 import { NavigationMenu } from "./MobileNavMenu";
 import { useAppContext } from "../context/AppContext";
+import { navigationItems } from "../data/navigation";
+import { useEffect } from "react";
 
 function MobileNav() {
   const { isNavOpen, setIsNavOpen } = useAppContext();
 
+  // Disable/enable body scrolling based on nav open state
+  useEffect(() => {
+    if (isNavOpen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "auto";
+    }
+
+    // Cleanup function to reset overflow when component unmounts
+    return () => {
+      document.body.style.overflow = "auto";
+    };
+  }, [isNavOpen]);
+
   return (
     <div>
-      <div className="flex h-[42px] items-center justify-between px-[2em]">
-        <Link href="/" className="font-semibold">
+      <div className="flex h-[4rem] items-center justify-between px-[2em]">
+        <Link href="/" className="text-[1.5rem] font-semibold">
           Univer Quest
         </Link>
         <button onClick={() => setIsNavOpen(!isNavOpen)}>
@@ -21,15 +35,17 @@ function MobileNav() {
       </div>
 
       <div
-        className={`fixed top-0 right-0 z-50 h-screen overscroll-contain bg-amber-500 transition-all duration-300 ease-in-out ${
+        className={`fixed top-0 right-0 z-50 h-screen overscroll-contain bg-white transition-all duration-300 ease-in-out ${
           isNavOpen
-            ? "w-[40vw] translate-x-0 opacity-100"
+            ? "w-[60vw] translate-x-0 opacity-100"
             : "w-0 translate-x-full opacity-0"
         }`}
       >
-        <div className="flex h-full flex-col p-4">
+        <div className="flex h-full flex-col overflow-y-auto p-4">
+          {" "}
+          {/* Add overflow-y-auto here */}
           <div className="mb-6 flex items-center justify-between">
-            <Link href="/" className="text-lg text-[.625rem] font-bold">
+            <Link href="/" className="text-lg text-[1rem] font-bold">
               UniverQuest
             </Link>
             <button onClick={() => setIsNavOpen(!isNavOpen)}>

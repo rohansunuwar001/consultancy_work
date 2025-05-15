@@ -33,7 +33,7 @@ export const NavigationMenu = ({ items, level = 0 }) => {
 
   // Function to calculate margin based on the level
   const getMarginLeft = () => {
-    return `${level * 8}px`; // Adjust '16px' to your desired indentation
+    return `${level * 8}px`; // Adjust '8px' to your desired indentation
   };
 
   return (
@@ -49,14 +49,14 @@ export const NavigationMenu = ({ items, level = 0 }) => {
                   alt="flags"
                   width={200}
                   height={100}
-                  className="w-[0.8rem] h-[0.4rem]"
+                  className="h-[1rem] w-[2rem]"
                 />
               )}
               <Link
-                onClick={() => setIsNavOpen(!isNavOpen)}
+                onClick={() => setIsNavOpen(false)} // Close nav on link click
                 href={item.href || "#"}
-                className={`text-blue-600   ${
-                  level == 0 ? "text-[0.625rem]" : "text-[0.5rem] "
+                className={`text-black ${
+                  level == 0 ? "text-[1rem]" : "text-[0.875rem]"
                 }`}
                 style={{ marginLeft: getMarginLeft() }} // Apply dynamic margin
               >
@@ -66,8 +66,8 @@ export const NavigationMenu = ({ items, level = 0 }) => {
           ) : (
             <div>
               <button
-                className={`text-[0.625rem] flex items-center w-full ${
-                  level == 0 ? "text-[0.625rem]" : "text-[0.5rem] "
+                className={`flex w-full items-center text-[1rem] ${
+                  level == 0 ? "text-[1rem]" : "text-[0.875rem]"
                 }`}
                 style={{ marginLeft: getMarginLeft() }} // Apply dynamic margin
                 onMouseDown={() =>
@@ -77,7 +77,7 @@ export const NavigationMenu = ({ items, level = 0 }) => {
                 {item.label}
                 {item.children && (
                   <ChevronDown
-                    size={10}
+                    size={15}
                     className={`transition-transform duration-200 ${
                       openItemIndex === index ? "rotate-180" : ""
                     }`}
@@ -86,7 +86,7 @@ export const NavigationMenu = ({ items, level = 0 }) => {
               </button>
               {openItemIndex === index && item.children && (
                 <div
-                  className={`transition-all duration-300 ease-in-out opacity-100`}
+                  className={`opacity-100 transition-all duration-300 ease-in-out`}
                 >
                   <NavigationMenu items={item.children} level={level + 1} />
                 </div>

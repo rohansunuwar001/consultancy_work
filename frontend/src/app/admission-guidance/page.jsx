@@ -48,7 +48,7 @@ function AdmissionGuidance() {
         </div>
       </div>
 
-      <div>
+      <div className="bg-background">
         <TitleDesc
           title="Our Admission Process"
           description="A structured approach to help you achieve your academic goals"
