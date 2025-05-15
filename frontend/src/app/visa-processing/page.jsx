@@ -82,12 +82,12 @@ function VisaProcess() {
       <div>
         <TitleDesc
           title="Countries We Support"
-          description="We help students pursue their dreams in top study destinations worldwide.Featured countries are shown below"
+          description="We help students pursue their dreams in top study destinations worldwide. Featured countries are shown below"
         />
-        <div className="grid px-[10em] md:grid-cols-2 md:grid-rows-2 lg:grid-cols-4 lg:grid-rows-1">
-          {countries.map((item, index) => {
-            return <Countries src={item.src} key={index} name={item.name} />;
-          })}
+        <div className="grid grid-cols-1 gap-4 px-6 md:grid-cols-2 lg:grid-cols-4 lg:gap-6 xl:px-[10em]">
+          {countries.map((item, index) => (
+            <Countries src={item.src} key={index} name={item.name} />
+          ))}
         </div>
       </div>
 
