@@ -40,11 +40,13 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
   return (
     <ul
       ref={containerRef}
-      className={`relative z-40 flex bg-white ${
+      className={`relative z-[1000] flex ${
         level !== 0 ? "min-w-[15em]" : "w-full"
       } h-full items-center justify-between ${
-        level == 1 ? "flex-col items-start p-[1rem] md:p-[1.5rem]" : ""
-      } ${level == 2 ? "flex-col items-start p-[1rem] md:p-[1.5rem]" : ""}`}
+        level == 1
+          ? "flex-col items-start bg-white/95 p-[1rem] shadow-md backdrop-blur-3xl md:p-[1.5rem]"
+          : ""
+      } ${level == 2 ? "flex-col items-start bg-white/95 p-[1rem] shadow-md backdrop-blur-3xl md:p-[1.5rem]" : ""}`}
     >
       {items.map((item, index) => (
         <li
