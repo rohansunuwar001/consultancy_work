@@ -6,9 +6,9 @@ function Footer() {
   const date = new Date().getFullYear();
 
   return (
-    <div>
+    <footer>
       <div className="relative z-20 mx-auto mt-[5em] max-w-[1900px] bg-[rgb(255,211,190)] md:mt-[10em]">
-        <div className="border-primary absolute bottom-full left-1/2 z-20 flex h-[15%] w-[80%] -translate-x-1/2 translate-y-1/2 flex-col items-center justify-center gap-1 border-1 bg-white px-[2em] py-[1em] text-[1rem] font-bold md:h-[55%] md:w-[90%]">
+        <div className="border-primary absolute bottom-full left-1/2 z-20 flex h-[15%] w-[80%] -translate-x-1/2 translate-y-1/2 flex-col items-center justify-center gap-1 rounded-lg border-1 bg-white px-[2em] py-[1em] text-[1rem] font-bold md:h-[55%] md:w-[90%]">
           <p className="text-[.8rem] md:text-[3rem]">
             Your Journey To <span className="text-primary">Success</span> Begins
             With Us!
@@ -86,7 +86,7 @@ function Footer() {
           <Copyright /> <p>{date} | ALL RIGHTS RESERVED BY UNIVERQUEST</p>
         </div>
       </div>
-    </div>
+    </footer>
   );
 }
 
