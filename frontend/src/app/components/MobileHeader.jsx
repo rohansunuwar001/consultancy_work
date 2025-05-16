@@ -6,7 +6,7 @@ import { useAppContext } from "../context/AppContext";
 import { navigationItems } from "../data/navigation";
 import { useEffect } from "react";
 
-function MobileNav() {
+function MobileHeader() {
   const { isNavOpen, setIsNavOpen } = useAppContext();
 
   // Disable/enable body scrolling based on nav open state
@@ -24,8 +24,8 @@ function MobileNav() {
   }, [isNavOpen]);
 
   return (
-    <div>
-      <div className="flex h-[4rem] items-center justify-between px-[1em]">
+    <header className="sticky top-0 z-[500] sm:hidden">
+      <div className="flex h-[4rem] items-center justify-between bg-white/80 px-[1em] shadow-md backdrop-blur-2xl">
         <Link href="/" className="text-[1.5rem] font-semibold">
           Univer Quest
         </Link>
@@ -64,8 +64,8 @@ function MobileNav() {
           onClick={() => setIsNavOpen(false)}
         />
       )}
-    </div>
+    </header>
   );
 }
 
-export default MobileNav;
+export default MobileHeader;
