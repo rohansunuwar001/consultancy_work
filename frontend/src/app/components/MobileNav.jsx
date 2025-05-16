@@ -25,7 +25,7 @@ function MobileNav() {
 
   return (
     <div>
-      <div className="flex h-[4rem] items-center justify-between px-[2em]">
+      <div className="flex h-[4rem] items-center justify-between px-[1em]">
         <Link href="/" className="text-[1.5rem] font-semibold">
           Univer Quest
         </Link>

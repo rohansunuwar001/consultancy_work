@@ -1,5 +1,6 @@
 import { ArrowRight, Copyright, Mail, Phone } from "lucide-react";
 import Link from "next/link";
+import Buttons from "@/components/common/ButtonHoverOrange";
 
 function Footer() {
   const date = new Date().getFullYear();
@@ -12,9 +13,7 @@ function Footer() {
             Your Journey To <span className="text-primary">Success</span> Begins
             With Us!
           </p>
-          <button className="flex h-fit w-fit items-center rounded-md bg-yellow-500 px-[1em] py-[.5em] text-[0.6255em] text-white transition-colors hover:bg-yellow-600 sm:text-[1rem]">
-            <span> Contact Us Now</span> <ArrowRight size={10} />
-          </button>
+          <Buttons text="Contact Us Now"></Buttons>
         </div>
         <div className="mt-[20%] pt-[5rem] md:flex md:justify-around md:pt-[10rem]">
           <div className="space-y-1 px-[1rem] md:w-[26.68em]">
@@ -24,9 +23,7 @@ function Footer() {
               top universities worldwide with expert counseling for Indian and
               international education.
             </p>
-            <button className="flex h-fit w-fit items-center rounded-md bg-yellow-500 px-[1em] py-[.5em] text-[0.6255em] text-white transition-colors hover:bg-yellow-600">
-              Learn More
-            </button>
+            <Buttons text="Learn More" />
           </div>
           <hr className="mx-auto my-[1em] w-[90%] opacity-50 md:hidden" />
           <div className="flex flex-col items-center p-[1rem]">

@@ -1,13 +1,14 @@
-import Buttons from "@/components/common/Buttons";
+import Buttons from "@/components/common/ButtonHoverOrange";
 import { navigationItems } from "../data/navigation";
 import NavMenu from "./NavMenu";
+import Link from "next/link";
 
 function Nav() {
   return (
     <div className="mx-auto grid h-[4.25em] max-w-[1900px] grid-cols-12 bg-white/80 shadow-md backdrop-blur-2xl">
       {/* Added background and shadow */}
-      <div className="z-50 col-span-1 flex items-center justify-center text-[1rem] font-semibold sm:col-span-2 lg:text-[1.5rem]">
-        UniverQuest
+      <div className="z-50 col-span-1 flex cursor-pointer items-center justify-center text-[1rem] font-semibold sm:col-span-2 lg:text-[1.5rem]">
+        <Link href="/">UniverQuest</Link>
       </div>
       {/* Centered logo */}
       <div className="flex items-center justify-around sm:col-span-8">
@@ -18,7 +19,7 @@ function Nav() {
         </nav>
       </div>
       <div className="z-50 col-span-1 flex items-center justify-center sm:col-span-2">
-        <Buttons />
+        <Buttons text="JOIN US" />
       </div>
     </div>
   );

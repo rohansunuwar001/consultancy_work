@@ -33,7 +33,7 @@ export const NavigationMenu = ({ items, level = 0 }) => {
 
   // Function to calculate margin based on the level
   const getMarginLeft = () => {
-    return `${level * 8}px`; // Adjust '8px' to your desired indentation
+    return `${level * 16}px`; // Adjust '8px' to your desired indentation
   };
 
   return (
@@ -66,7 +66,7 @@ export const NavigationMenu = ({ items, level = 0 }) => {
           ) : (
             <div>
               <button
-                className={`flex w-full items-center text-[1rem] ${
+                className={`flex w-full items-center ${
                   level == 0 ? "text-[1rem]" : "text-[0.875rem]"
                 }`}
                 style={{ marginLeft: getMarginLeft() }} // Apply dynamic margin
