@@ -9,7 +9,7 @@ import AvailableBatch from "./AvailableBatch";
 
 function CourseDuration() {
   return (
-    <div className="border">
+    <div>
       <div>
         <AboutCourse aboutCourse={courseOverview} />
       </div>
@@ -53,7 +53,7 @@ function CourseDuration() {
               {courseOverview.description}
             </p>
           </div>
-          <div className="grid grid-cols-3 grid-rows-1 gap-2">
+          <div className="grid-row-4 sm:grid-row-1 grid grid-cols-1 gap-2 sm:grid-cols-3">
             {AvailableBatches.map((item, index) => {
               return (
                 <AvailableBatch

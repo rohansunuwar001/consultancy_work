@@ -3,7 +3,7 @@ import AssessmentSkillsCard from "./SkillAssessmentCard";
 
 function AboutIelts({ aboutIelts }) {
   return (
-    <div className="border">
+    <div>
       <div>
         <AboutCourse aboutCourse={aboutIelts} />
       </div>

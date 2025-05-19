@@ -4,11 +4,11 @@ import CourseCard from "./CourseCard";
 
 function CourseDetails() {
   return (
-    <div className="mt-6 border lg:col-span-2">
+    <div className="mt-2 md:mt-6 lg:col-span-2">
       <div>
         <AboutCourse aboutCourse={text} />
       </div>
-      <div className="grid grid-cols-2 grid-rows-2 gap-4 p-4">
+      <div className="grid-row-4 grid grid-cols-1 gap-4 p-1 sm:grid-cols-2 sm:grid-rows-2 md:p-4">
         {courseDetails.map((item, index) => {
           // console.log(item.list);
           return (

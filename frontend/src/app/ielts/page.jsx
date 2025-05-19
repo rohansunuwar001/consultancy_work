@@ -14,6 +14,7 @@ import Information from "@/components/common/Information";
 import reasons from "../data/ilets/iletsProcess";
 import AboutIelts from "./_components/AboutIelts";
 import CourseOverviewContainer from "./_components/CourseOverviewContainer";
+import StudentReview from "./_components/StudentReview";
 
 function page() {
   return (
@@ -34,7 +35,7 @@ function page() {
         </p>
       </div>
 
-      <div className="mb-6 grid grid-cols-1 grid-rows-4 justify-items-center gap-2 px-[5em] md:grid-cols-2 md:grid-rows-2 lg:grid-cols-4 lg:grid-rows-1">
+      <div className="mb-10 grid grid-cols-1 grid-rows-4 justify-items-center gap-2 px-2 md:grid-cols-2 md:grid-rows-2 md:px-[5em] lg:grid-cols-4 lg:grid-rows-1">
         {reasons.map((item, index) => {
           return (
             <Information
@@ -48,6 +49,8 @@ function page() {
       </div>
 
       <CourseOverviewContainer />
+
+      <StudentReview />
     </div>
   );
 }
