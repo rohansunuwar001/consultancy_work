@@ -11,7 +11,7 @@ export default function BackToTop() {
         onClick={scrollToTop}
         className="bg-primary hover:bg-primary/80 fixed right-8 bottom-8 z-50 rounded-full p-3 text-white shadow-lg transition-all"
       >
-        <ChevronUp size={30} />
+        <ChevronUp className="size-10" />
       </button>
     )
   );
