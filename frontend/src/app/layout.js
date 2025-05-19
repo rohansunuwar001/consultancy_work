@@ -29,7 +29,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressContentEditableWarning suppressHydrationWarning>
       <body className={`${outfit.className} antialiased`}>
         <AppProvider>
           <div className="sm:hidden">
