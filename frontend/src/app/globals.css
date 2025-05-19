@@ -4,7 +4,8 @@
     --color-primary: #FB5607;
     --color-secondary: #284B63;
     --color-lighttext: #828282;
-    --font-montserrat: var(--font-montserrat); 
+    --color-background: #F9F9F9;
+    --font-montserrat: var(--font-montserrat);
     --font-merriweather: var(--font-merriweather);
 }
 

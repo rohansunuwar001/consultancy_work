@@ -15,10 +15,7 @@ export const navigationItems = [
       {
         label: "Test Preparation",
         children: [
-          {
-            label: "IELTS",
-            children: [{ label: "General", href: "/ielts/general" }],
-          },
+          { label: "IELTS", href: "/ielts" },
           { label: "PTE", href: "/pte" },
           { label: "TOEFL", href: "/toefl" },
           { label: "SAT", href: "/sat" },

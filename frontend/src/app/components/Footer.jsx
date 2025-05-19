@@ -1,20 +1,19 @@
 import { ArrowRight, Copyright, Mail, Phone } from "lucide-react";
 import Link from "next/link";
+import Buttons from "@/components/common/ButtonHoverOrange";
 
 function Footer() {
   const date = new Date().getFullYear();
 
   return (
-    <div>
+    <footer>
       <div className="relative z-20 mx-auto mt-[5em] max-w-[1900px] bg-[rgb(255,211,190)] md:mt-[10em]">
-        <div className="border-primary absolute bottom-full left-1/2 z-20 flex h-[15%] w-[80%] -translate-x-1/2 translate-y-1/2 flex-col items-center justify-center gap-1 border-1 bg-white px-[2em] py-[1em] text-[1rem] font-bold md:h-[55%] md:w-[90%]">
+        <div className="border-primary absolute bottom-full left-1/2 z-20 flex h-[15%] w-[80%] -translate-x-1/2 translate-y-1/2 flex-col items-center justify-center gap-1 rounded-lg border-1 bg-white px-[2em] py-[1em] text-[1rem] font-bold md:h-[55%] md:w-[90%]">
           <p className="text-[.8rem] md:text-[3rem]">
             Your Journey To <span className="text-primary">Success</span> Begins
             With Us!
           </p>
-          <button className="flex h-fit w-fit items-center rounded-md bg-yellow-500 px-[1em] py-[.5em] text-[0.6255em] text-white transition-colors hover:bg-yellow-600 sm:text-[1rem]">
-            <span> Contact Us Now</span> <ArrowRight size={10} />
-          </button>
+          <Buttons text="Contact Us Now"></Buttons>
         </div>
         <div className="mt-[20%] pt-[5rem] md:flex md:justify-around md:pt-[10rem]">
           <div className="space-y-1 px-[1rem] md:w-[26.68em]">
@@ -24,9 +23,7 @@ function Footer() {
               top universities worldwide with expert counseling for Indian and
               international education.
             </p>
-            <button className="flex h-fit w-fit items-center rounded-md bg-yellow-500 px-[1em] py-[.5em] text-[0.6255em] text-white transition-colors hover:bg-yellow-600">
-              Learn More
-            </button>
+            <Buttons text="Learn More" />
           </div>
           <hr className="mx-auto my-[1em] w-[90%] opacity-50 md:hidden" />
           <div className="flex flex-col items-center p-[1rem]">
@@ -89,7 +86,7 @@ function Footer() {
           <Copyright /> <p>{date} | ALL RIGHTS RESERVED BY UNIVERQUEST</p>
         </div>
       </div>
-    </div>
+    </footer>
   );
 }
 

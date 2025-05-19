@@ -1,10 +1,12 @@
 // layout.js (or RootLayout.js)
 import { Merriweather, Montserrat, Outfit } from "next/font/google";
 import "./globals.css";
-import MobileHeader from "./components/MobileNav";
-import Nav from "./components/Nav";
+import Nav from "./components/DesktopHeader";
 import Footer from "./components/Footer";
 import { AppProvider } from "./context/AppContext";
+import DesktopHeader from "./components/DesktopHeader";
+import MobileHeader from "./components/MobileHeader";
+import BackToTop from "@/components/common/BackToTop";
 
 const montserrat = Montserrat({
   variable: "--font-montserrat",
@@ -32,13 +34,10 @@ export default function RootLayout({ children }) {
     <html lang="en" suppressContentEditableWarning suppressHydrationWarning>
       <body className={`${outfit.className} antialiased`}>
         <AppProvider>
-          <div className="sm:hidden">
-            <MobileHeader />
-          </div>
-          <div className="hidden sm:block">
-            <Nav />
-          </div>
+          <MobileHeader />
+          <DesktopHeader />
           <main className="mx-auto max-w-[1900px]">{children}</main>
+          <BackToTop />
           <Footer />
         </AppProvider>
       </body>
