@@ -5,7 +5,7 @@ import Link from "next/link";
 
 function DesktopHeader() {
   return (
-    <header className="z-[1000] mx-auto hidden h-[4.25em] max-w-[1900px] grid-cols-12 bg-white/80 shadow-md backdrop-blur-2xl sm:sticky sm:top-0 sm:grid">
+    <header className="z-[1000] mx-auto hidden h-[4.25em] max-w-[1900px] grid-cols-12 bg-white/60 shadow-md backdrop-blur-xl sm:sticky sm:top-0 sm:grid">
       {/* Added background and shadow */}
       <div className="z-50 col-span-1 flex cursor-pointer items-center justify-center text-[1rem] font-semibold sm:col-span-2 lg:text-[1.5rem]">
         <Link href="/">UniverQuest</Link>
