@@ -47,8 +47,8 @@ const Contact_Content = () => {
   ];
 
   return (
-    <section className="main-container my-5 px-5">
-      <div className="inner-container flex flex-col lg:flex-row justify-center gap-1 mx-20">
+    <section className="main-container my-5 px-1 lg:px-20">
+      <div className="inner-container flex flex-col lg:flex-row justify-center mx-4 xl:px-8">
         {/* Left Side - Content */}
         <div className="left-side flex-1">
           <ContactandJoinComm title={title} highlightIndexes={highlightIndexes} />
@@ -57,8 +57,15 @@ const Contact_Content = () => {
         </div>
 
         {/* Right Side - Form */}
-        <div className="right-side flex-1 rounded-lg shadow-md">
           <FormSection />
+      
+      </div>
+      <div className="map-section mx-4 xl:px-8">
+        <div className="title text-3xl font-semibold">
+          <h2>Visit Us at Our Office :</h2>
+        </div>
+        <div className="map-area mt-5 ">
+         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d624.3808649783973!2d85.3440149831949!3d27.716312156760686!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb19a0eab76e1f%3A0x8132748f05a2449c!2s99%20Shop%20Chabahil!5e0!3m2!1sen!2snp!4v1747733431981!5m2!1sen!2snp" width="600" height="450"  className='border-0 w-full h-[40rem]' allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
       </div>
     </section>

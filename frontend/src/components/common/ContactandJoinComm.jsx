@@ -17,12 +17,13 @@ const formatTitleFirst = (text, highlightIndexes = []) => {
 
 const ContactandJoinComm = ({ title, highlightIndexes }) => {
   return (
-    <div>
-      <div className="main w-[549px] my-10">
-        <h2 className='text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-start not-italic'>
-          {formatTitleFirst(title, highlightIndexes)}
-        </h2>
-      </div>
+<div className='w-full'>
+
+<div className="w-full xl:w-[550px] my-6">
+      <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold text-start leading-snug">
+        {formatTitleFirst(title, highlightIndexes)}
+      </h2>
+</div>
     </div>
   )
 }

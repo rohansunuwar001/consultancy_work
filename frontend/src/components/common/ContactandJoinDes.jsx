@@ -1,17 +1,15 @@
-import React from 'react'
+import React from 'react';
 
 const ContactandJoinDes = ({ description }) => {
   return (
-    <div>
-      <div className="main w-[549px] my-5">
-        <div className="inner-des">
-          <h4 className='text-base font-normal not-italic  '>
-            {description}
-          </h4>
-        </div>
+    <div className="w-full lg:w-[550px] my-4">
+      <div className="max-w-3xl">
+        <h4 className="text-sm sm:text-base md:text-lg font-normal leading-relaxed text-[#284B63]">
+          {description}
+        </h4>
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default ContactandJoinDes
+export default ContactandJoinDes;
