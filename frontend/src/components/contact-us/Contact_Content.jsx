@@ -65,7 +65,7 @@ const Contact_Content = () => {
           <h2>Visit Us at Our Office :</h2>
         </div>
         <div className="map-area mt-5 ">
-         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d624.3808649783973!2d85.3440149831949!3d27.716312156760686!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb19a0eab76e1f%3A0x8132748f05a2449c!2s99%20Shop%20Chabahil!5e0!3m2!1sen!2snp!4v1747733431981!5m2!1sen!2snp" width="600" height="450"  className='border-0 w-full h-[40rem]' allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.0195784040366!2d85.34167071163961!3d27.71668177607782!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39eb190028abb2a5%3A0xa3be57230491f1f7!2sN9%20Solution%20(Nnine%20Solution)!5e0!3m2!1sen!2snp!4v1747808036000!5m2!1sen!2snp" width="600" height="450" allowFullScreen="allowFullScreen" className='border-0 w-full h-[40rem]'  loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
         </div>
       </div>
     </section>
