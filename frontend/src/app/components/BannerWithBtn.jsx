@@ -16,7 +16,7 @@ const BannerwithBtn = ({
       {" "}
       {/* Added relative positioning for overlay */}
       <div
-        className="h-[420px] bg-cover bg-center bg-no-repeat lg:h-[520px] 2xl:h-[600px]"
+        className="h-[520px] bg-cover bg-center bg-no-repeat lg:h-[550px] 2xl:h-[600px]"
         style={{ backgroundImage: `url(${image})` }}
       >
         {/* Optional: Add a subtle gradient for better text readability */}
