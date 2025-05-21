@@ -98,7 +98,7 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                   setOpenItemIndex(index === openItemIndex ? null : index)
                 }
                 className={`flex w-full cursor-pointer items-center text-[1rem] sm:text-[.75rem] md:text-[1rem] ${
-                  level == 1 ? "flex-col items-start" : ""
+                  level == 1 ? "flex-col items-start px-3" : ""
                 } whitespace-nowrap`}
               >
                 {/*INCREASE THE LEVEL HERE FOR MORE NESTED NAVLINKS */}
@@ -106,7 +106,7 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                   <>
                     <span>{item.label}</span>
                     <ChevronDown
-                      className={`size-5 transition-transform duration-300 ${
+                      className={`transition-transform duration-300 sm:size-3 md:size-5 ${
                         openItemIndex === index ? "rotate-180" : ""
                       }`}
                     />
@@ -115,7 +115,7 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                 {level == 1 && (
                   <div className="flex items-center">
                     <ChevronRight
-                      className={`size-5 transition-transform duration-300 ${
+                      className={`transition-transform duration-300 sm:size-3 md:size-5 ${
                         openItemIndex === index ? "rotate-90" : ""
                       }`}
                     />
@@ -125,7 +125,7 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                 {level == 2 && (
                   <div className="flex items-center">
                     <ChevronRight
-                      className={`size-5 transition-transform duration-300 ${
+                      className={`transition-transform duration-300 sm:size-3 md:size-5 ${
                         openItemIndex === index ? "rotate-90" : ""
                       }`}
                     />
@@ -135,7 +135,7 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                 {level == 3 && (
                   <div className="flex items-center">
                     <ChevronRight
-                      className={`size-5 transition-transform duration-300 ${
+                      className={`transition-transform duration-300 sm:size-3 md:size-5 ${
                         openItemIndex === index ? "rotate-90" : ""
                       }`}
                     />

@@ -1,6 +1,7 @@
 import { ArrowRight, Copyright, Mail, Phone } from "lucide-react";
 import Link from "next/link";
 import Buttons from "@/components/common/ButtonHoverOrange";
+import LinkHover from "./LinkHover";
 
 function Footer() {
   const date = new Date().getFullYear();
@@ -27,54 +28,54 @@ function Footer() {
           </div>
           <hr className="mx-auto my-[1em] w-[90%] opacity-50 md:hidden" />
           <div className="flex flex-col items-center p-[1rem]">
-            <p className="md:text-[1.375rem]">Who Are We</p>
+            <p className="font-semibold md:text-[1.5rem]">Who Are We</p>
             <nav className="mt-[1em]">
-              <ul className="space-y-1 text-center text-[0.625rem] md:text-start md:text-[1rem]">
+              <ul className="space-y-1 text-center text-[1rem] md:text-start md:text-[1rem]">
                 <li>
-                  <Link href="#">Introduction</Link>
+                  <LinkHover href="#" label="Introduction" />
                 </li>
                 <li>
-                  <Link href="#">Admission Guidance</Link>
+                  <LinkHover href="#" label="Admission Guidance" />
                 </li>
                 <li>
-                  <Link href="#">Testimonials</Link>
+                  <LinkHover href="#" label="Testimonials" />
                 </li>
                 <li>
-                  <Link href="#">Career Counselling</Link>
+                  <LinkHover href="#" label="Career Counselling" />
                 </li>
               </ul>
             </nav>
           </div>
           <hr className="mx-auto my-[1em] w-[90%] opacity-50 md:hidden" />
           <div className="flex flex-col items-center p-[1rem]">
-            <p className="md:text-[1.375rem]">Quick Links</p>
+            <p className="font-semibold md:text-[1.5rem]">Quick Links</p>
             <nav className="mt-[1em]">
-              <ul className="space-y-1 text-center text-[0.625rem] md:text-start md:text-[1rem]">
+              <ul className="space-y-1 text-center text-[1rem] md:text-start">
                 <li>
-                  <Link href="#">Join Us</Link>
+                  <LinkHover href="#" label="Join Us" />
                 </li>
                 <li>
-                  <Link href="#">Privacy Policy</Link>
+                  <LinkHover href="#" label="Privacy Policy" />
                 </li>
                 <li>
-                  <Link href="#">Needed Documents</Link>
+                  <LinkHover href="#" label="Needed Documents" />
                 </li>
               </ul>
             </nav>
           </div>
           <hr className="mx-auto my-[1em] w-[90%] opacity-50 md:hidden" />
-          <div className="flex flex-col items-center p-[1rem]">
-            <p className="md:text-[1.375rem]">Get In Touch</p>
-            <div className="mx-auto mt-[1em] flex flex-col text-center text-[0.625rem] md:text-start md:text-[1rem]">
-              <div className="flex items-center justify-center gap-1 md:w-fit">
-                <Phone className="size-2 md:size-5" />
+          <div className="flex flex-col items-center gap-2 p-[1rem]">
+            <p className="font-semibold md:text-[1.5rem]">Get In Touch</p>
+            <div className="mx-auto mt-[1em] flex flex-col text-center text-[1rem] md:text-start">
+              <div className="flex items-center justify-center gap-2 md:w-fit">
+                <Phone className="size-5" />
                 <p>Phone</p>
               </div>
               <p>+01 986623</p>
               <p>+977 98534563</p>
 
-              <div className="flex w-fit items-center justify-center gap-1">
-                <Mail className="size-2 md:size-5" />
+              <div className="flex w-fit items-center justify-center gap-2">
+                <Mail className="size-5" />
                 <span>Email</span>
                 <p>email@gmail.com</p>
               </div>
