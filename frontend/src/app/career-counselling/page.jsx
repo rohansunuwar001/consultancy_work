@@ -1,7 +1,27 @@
-import CounsellingProcess from "./_components/CounsellingProcess";
-import Hero from "./_components/Hero";
-import Services from "./_components/Services";
-import WhyChooseCounselling from "./_components/WhyChooseCounselling";
+"use client";
+
+import dynamic from "next/dynamic";
+import Loading from "./../loading";
+
+// Dynamic component imports
+const Hero = dynamic(() => import("./_components/Hero"), {
+  loading: () => <Loading />,
+});
+const WhyChooseCounselling = dynamic(
+  () => import("./_components/WhyChooseCounselling"),
+  {
+    loading: () => <Loading />,
+  },
+);
+const Services = dynamic(() => import("./_components/Services"), {
+  loading: () => <Loading />,
+});
+const CounsellingProcess = dynamic(
+  () => import("./_components/CounsellingProcess"),
+  {
+    loading: () => <Loading />,
+  },
+);
 
 const CareerCounselling = () => {
   return (
@@ -13,4 +33,5 @@ const CareerCounselling = () => {
     </div>
   );
 };
+
 export default CareerCounselling;

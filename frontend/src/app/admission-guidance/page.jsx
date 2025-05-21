@@ -1,5 +1,8 @@
-import TitleDesc from "@/components/common/TitleDesc";
-import GalleryBanner from "../components/GalleryBanner";
+"use client";
+
+import dynamic from "next/dynamic";
+import Loading from "./../../app/loading";
+
 import {
   image1,
   titleFirst,
@@ -8,12 +11,30 @@ import {
   list,
   highlightIndexes,
 } from "./../data/admission-guidance/list";
+
 import services from "../data/admission-guidance/consultingServices";
-import AdmissionInformation from "./_components/AdmissionInformation";
 import admissionSteps from "../data/admission-guidance/admissionSteps";
-import Steps from "@/components/common/Steps";
 import admissionReasons from "../data/admission-guidance/admissionSteps";
-import Information from "@/components/common/Information";
+
+// Dynamic imports
+const GalleryBanner = dynamic(() => import("../components/GalleryBanner"), {
+  loading: () => <Loading />,
+});
+const TitleDesc = dynamic(() => import("@/components/common/TitleDesc"), {
+  loading: () => <Loading />,
+});
+const AdmissionInformation = dynamic(
+  () => import("./_components/AdmissionInformation"),
+  {
+    loading: () => <Loading />,
+  },
+);
+const Steps = dynamic(() => import("@/components/common/Steps"), {
+  loading: () => <Loading />,
+});
+const Information = dynamic(() => import("@/components/common/Information"), {
+  loading: () => <Loading />,
+});
 
 function AdmissionGuidance() {
   return (
@@ -33,18 +54,16 @@ function AdmissionGuidance() {
           description="Comprehensive support to help you achieve your academic goals"
         />
         <div className="grid grid-cols-1 grid-rows-1 gap-2 px-[2em] sm:px-[5em] md:grid-cols-2 md:grid-rows-1 lg:grid-cols-3 lg:grid-rows-1">
-          {services.map((item, index) => {
-            return (
-              <AdmissionInformation
-                key={index}
-                src={item.src}
-                title={item.title}
-                subtitle={item.subtitle}
-                list={item.list}
-                tickSrc={item.tickSrc}
-              />
-            );
-          })}
+          {services.map((item, index) => (
+            <AdmissionInformation
+              key={index}
+              src={item.src}
+              title={item.title}
+              subtitle={item.subtitle}
+              list={item.list}
+              tickSrc={item.tickSrc}
+            />
+          ))}
         </div>
       </div>
 
@@ -54,36 +73,31 @@ function AdmissionGuidance() {
           description="A structured approach to help you achieve your academic goals"
         />
         <div className="grid px-[5em] md:grid-cols-2 md:grid-rows-2 lg:grid-cols-4 lg:grid-rows-1">
-          {admissionSteps.map((item, index) => {
-            return (
-              <Steps
-                key={index}
-                src={item.src}
-                title={item.title}
-                subtitle={item.subtitle}
-              />
-            );
-          })}
+          {admissionSteps.map((item, index) => (
+            <Steps
+              key={index}
+              src={item.src}
+              title={item.title}
+              subtitle={item.subtitle}
+            />
+          ))}
         </div>
       </div>
 
       <div>
         <TitleDesc
-          title="Why Student Choose Us"
+          title="Why Students Choose Us"
           description="Join thousands of successful students who achieved their academic dreams with us"
         />
-
         <div className="grid grid-cols-1 grid-rows-1 gap-2 px-[5em] md:grid-cols-2 md:grid-rows-1 lg:grid-cols-3 lg:grid-rows-1">
-          {admissionReasons.map((item, index) => {
-            return (
-              <Information
-                key={index}
-                src={item.src}
-                title={item.title}
-                subtitle={item.subtitle}
-              />
-            );
-          })}
+          {admissionReasons.map((item, index) => (
+            <Information
+              key={index}
+              src={item.src}
+              title={item.title}
+              subtitle={item.subtitle}
+            />
+          ))}
         </div>
       </div>
     </div>
