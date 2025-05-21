@@ -7,15 +7,15 @@ function Footer() {
 
   return (
     <footer>
-      <div className="relative z-20 mx-auto max-w-[1900px] bg-[rgb(255,211,190)]">
-        <div className="border-primary absolute bottom-full left-1/2 z-20 flex h-[15%] w-[80%] -translate-x-1/2 translate-y-1/2 flex-col items-center justify-center gap-1 rounded-lg border-1 bg-white px-[2em] py-[1em] text-[1rem] font-bold md:h-[55%] md:w-[90%]">
-          <p className="text-[.8rem] md:text-[3rem]">
+      <div className="relative z-20 mx-auto max-w-[1900px] border-1 border-[rgb(255,211,190)] bg-[rgb(255,211,190)]">
+        <div className="border-primary absolute bottom-full left-1/2 z-20 flex h-[15%] w-[80%] -translate-x-1/2 translate-y-1/2 flex-col items-center justify-center gap-1 rounded-lg border-1 bg-white px-[2em] py-[1em] text-[1rem] font-bold md:h-[45%] md:w-[85%]">
+          <p className="text-center text-[.8rem] md:text-[3rem]">
             Your Journey To <span className="text-primary">Success</span> Begins
             With Us!
           </p>
           <Buttons text="Contact Us Now"></Buttons>
         </div>
-        <div className="mt-[20%] pt-[5rem] md:flex md:justify-around md:pt-[10rem]">
+        <div className="mt-[10%] pt-[3rem] md:flex md:justify-around md:pt-[5rem]">
           <div className="space-y-1 px-[1rem] md:w-[26.68em]">
             <p className="text-[0.875rem] md:text-[1.5rem]">UniverQuest</p>
             <p className="text-[1rem]">
@@ -80,10 +80,11 @@ function Footer() {
               </div>
             </div>
           </div>
-          <hr className="mx-auto my-[1em] w-[90%] opacity-20 md:hidden" />
+          <hr className="mx-auto my-[1em] w-[95%] opacity-20" />
         </div>
+
         <div className="flex items-center justify-center p-[0.875rem] text-[0.75rem] font-medium md:p-[1.5rem] md:text-[1rem]">
-          <Copyright /> <p>{date} | ALL RIGHTS RESERVED BY UNIVERQUEST</p>
+          <Copyright /> <p> {date} | ALL RIGHTS RESERVED BY UNIVERQUEST</p>
         </div>
       </div>
     </footer>

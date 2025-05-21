@@ -21,16 +21,16 @@ const Hero = () => {
     <div className="overflow-hidden">
       <Slider {...settings}>
         {/* Slide 1 */}
-        <div className="relative flex justify-center items-center w-screen h-screen md:h-[600px]">
+        <div className="relative flex h-screen w-screen items-center justify-center md:h-[600px]">
           <Image
             src="/home/hero/firstimage.png"
             alt="Firstimage"
             fill
-            className="object-cover w-full h-full"
+            className="h-full w-full object-cover"
             priority
           />
-          <div className="absolute inset-0 flex flex-col mt-5 items-center justify-center text-white text-center px-4">
-            <h2 className="text-[36px] md:text-[64px] font-bold mb-6 leading-tight font-montserrat">
+          <div className="absolute inset-0 mt-5 flex flex-col items-center justify-center px-4 text-center text-white">
+            <h2 className="font-montserrat mb-6 text-[36px] leading-tight font-bold md:text-[64px]">
               Embark on Your{" "}
               <span className="text-primary">
                 Global <br /> Education
@@ -46,15 +46,15 @@ const Hero = () => {
         </div>
 
         {/* Slide 2 */}
-        <div className="relative flex justify-center items-center w-screen h-screen md:h-[600px]">
+        <div className="relative flex h-screen w-screen items-center justify-center md:h-[600px]">
           <Image
             src="/home/hero/secondimage.png"
             alt="Secondimage"
             fill
-            className="object-cover w-full h-full"
+            className="h-full w-full object-cover"
           />
-          <div className="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-white text-center px-4">
-            <h2 className="text-[36px] md:text-[64px] font-bold mb-6 leading-tight font-montserrat">
+          <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/40 px-4 text-center text-white">
+            <h2 className="font-montserrat mb-6 text-[36px] leading-tight font-bold md:text-[64px]">
               "Begin Your Journey to the <br /> World's{" "}
               <span className="text-primary">Top Universities </span> Today!"
             </h2>
@@ -67,15 +67,15 @@ const Hero = () => {
         </div>
 
         {/* Slide 3 */}
-        <div className="relative flex justify-center items-center w-screen h-screen md:h-[600px]">
+        <div className="relative flex h-screen w-screen items-center justify-center md:h-[600px]">
           <Image
             src="/home/hero/thirdimage.png"
             alt="Thirdimage"
             fill
-            className="object-cover w-full h-full"
+            className="h-full w-full object-cover"
           />
-          <div className="absolute inset-0 bg-black/40 flex flex-col items-center justify-center text-white text-center px-4">
-            <h2 className="text-[36px] md:text-[64px] font-bold mb-6 leading-tight font-montserrat">
+          <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/40 px-4 text-center text-white">
+            <h2 className="font-montserrat mb-6 text-[36px] leading-tight font-bold md:text-[64px]">
               "Start Your Journey to{" "}
               <span className="text-primary">
                 Mastering <br /> Global Languages{" "}

@@ -2,7 +2,7 @@ import React from "react";
 
 const TitleDesc = ({ title, description, icon }) => {
   return (
-    <div className="px-4 py-10">
+    <div className="w-full px-4 py-10">
       <div className="main-container">
         <div className="first flex items-center justify-center">
           <div className="flex items-center gap-6 text-[1rem] font-semibold text-[#284B63] sm:text-[1.75rem]">
@@ -17,7 +17,7 @@ const TitleDesc = ({ title, description, icon }) => {
         </div>
 
         <div className="second flex items-center justify-center">
-          <div className="mt-4 w-[641px] text-center text-[0.625rem] font-normal text-[#828282] sm:text-[1rem]">
+          <div className="mt-4 w-[641px] text-center text-[0.625rem] font-normal wrap-normal text-[#828282] sm:text-[1rem]">
             <h4>{description}</h4>
           </div>
         </div>
