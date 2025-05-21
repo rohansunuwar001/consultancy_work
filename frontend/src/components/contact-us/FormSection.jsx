@@ -156,7 +156,7 @@ const FormSection = () => {
               rows="4"
               name="message"
               id="message"
-              // required
+              required
               placeholder="Enter your message"
               value={formData.message}
               onChange={handleChange}
