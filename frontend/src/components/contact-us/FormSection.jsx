@@ -174,7 +174,7 @@ const FormSection = () => {
               transformOrigin: "0 0"
             }}
             >
-              <div className="g-recaptcha" data-sitekey="6LdSpz8rAAAAAHDWM72Nca7lFo26RIjHGpnqU_S5"></div>
+              <div className="g-recaptcha" data-sitekey="6LdifkIrAAAAANu1cacXyIo9mK355fkdeXOkMr28"></div>
             </div>
           )}
 
