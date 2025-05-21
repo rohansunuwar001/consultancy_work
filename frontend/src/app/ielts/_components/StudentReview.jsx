@@ -4,7 +4,7 @@ import review from "./../../data/ilets/studentReview";
 
 function StudentReview() {
   return (
-    <div className="bg-background h-full p-4">
+    <div className="bg-background h-full px-4 pb-[5em] md:pb-[8em] lg:pb-[10em]">
       <TitleDesc
         title="What Our Students Have to Say!"
         description="Real Students, Real Journeys to Success"
