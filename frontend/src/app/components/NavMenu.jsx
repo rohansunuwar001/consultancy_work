@@ -98,7 +98,9 @@ export function NavMenu({ items, level = 0, onCloseAll }) {
                   setOpenItemIndex(index === openItemIndex ? null : index)
                 }
                 className={`flex w-full cursor-pointer items-center text-[1rem] sm:text-[.75rem] md:text-[1rem] ${
-                  level == 1 ? "flex-col items-start px-3" : ""
+                  level == 1
+                    ? "flex-col items-start sm:px-[0.5rem] md:px-0"
+                    : ""
                 } whitespace-nowrap`}
               >
                 {/*INCREASE THE LEVEL HERE FOR MORE NESTED NAVLINKS */}
