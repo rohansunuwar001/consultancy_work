@@ -11,7 +11,7 @@ const Newsletter = () => {
   };
 
   return (
-    <div>
+    <div className="pb-[5em] sm:pb-[7em] md:pb-[10em]">
       <TitleDesc
         title={"Newsletter"}
         description={"Get our latest offers and news in your email."}
