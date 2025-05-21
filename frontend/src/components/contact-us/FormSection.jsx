@@ -17,8 +17,6 @@ const FormSection = () => {
 
   useEffect(() => {
     setIsClient(true);
-
-    // Load reCAPTCHA script
     const script = document.createElement("script");
     script.src = "https://www.google.com/recaptcha/api.js";
     script.async = true;
@@ -32,7 +30,6 @@ const FormSection = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-
     const recaptchaResponse = window.grecaptcha.getResponse();
     if (!recaptchaResponse) {
       alert("Please complete the reCAPTCHA");
@@ -40,7 +37,6 @@ const FormSection = () => {
     }
 
     setLoading(true);
-
     const currentDateTime = new Date().toLocaleString();
 
     const dataToSend = {
@@ -50,13 +46,13 @@ const FormSection = () => {
 
     emailjs
       .send(
-        "service_xgeecyn",    // Replace with your EmailJS Service ID
-        "template_nqbk0xk",   // Replace with your EmailJS Template ID
+        "service_xgeecyn",
+        "template_nqbk0xk",
         dataToSend,
-        "BMG0TJsnL5hoh9nKD"   // Replace with your EmailJS Public Key
+        "BMG0TJsnL5hoh9nKD"
       )
       .then(
-        (result) => {
+        () => {
           alert("Message sent successfully!");
           setLoading(false);
           setFormData({
@@ -71,7 +67,7 @@ const FormSection = () => {
             window.grecaptcha.reset();
           }
         },
-        (error) => {
+        () => {
           alert("Failed to send message, please try again.");
           setLoading(false);
         }
@@ -79,8 +75,8 @@ const FormSection = () => {
   };
 
   return (
-    <div className="w-full">
-      <div className="bg-white p-6 rounded-lg shadow-md w-full">
+    <div className="w-full xl:w-[669px] h-[880px] mt-12 bg-transparent">
+      <div className=" mx-auto bg-white p-6 sm:p-8 rounded-lg shadow-slate-500 shadow-md w-full">
         <form onSubmit={handleSubmit} className="space-y-5">
           {/* Full Name */}
           <div className="flex flex-col">
@@ -95,7 +91,7 @@ const FormSection = () => {
               placeholder="Enter your full name"
               value={formData.name}
               onChange={handleChange}
-              className="px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#284B63]"
+              className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#284B63]"
             />
           </div>
 
@@ -112,7 +108,7 @@ const FormSection = () => {
               placeholder="Enter your email"
               value={formData.email}
               onChange={handleChange}
-              className="px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#284B63]"
+              className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#284B63]"
             />
           </div>
 
@@ -129,7 +125,7 @@ const FormSection = () => {
               placeholder="Enter your mobile number"
               value={formData.contact}
               onChange={handleChange}
-              className="px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#284B63]"
+              className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#284B63]"
             />
           </div>
 
@@ -137,6 +133,7 @@ const FormSection = () => {
           <div className="flex flex-col">
             <label htmlFor="address" className="text-gray-700 font-semibold mb-1">
               Address
+               {/* <span className="text-red-600">*</span> */}
             </label>
             <input
               type="text"
@@ -145,14 +142,15 @@ const FormSection = () => {
               placeholder="Enter your address"
               value={formData.address}
               onChange={handleChange}
-              className="px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#284B63]"
+              className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#284B63]"
             />
           </div>
 
           {/* Message */}
           <div className="flex flex-col">
             <label htmlFor="message" className="text-gray-700 font-semibold mb-1">
-              Message
+              Message 
+              {/* <span className="text-red-600">*</span> */}
             </label>
             <textarea
               rows="4"
@@ -162,21 +160,34 @@ const FormSection = () => {
               placeholder="Enter your message"
               value={formData.message}
               onChange={handleChange}
-              className="px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#284B63]"
+              className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#284B63] "
             />
           </div>
 
-          {/* reCAPTCHA */}
+          <div className="flex flex-col">
+
           {isClient && (
-            <div className="g-recaptcha" data-sitekey="6LdSpz8rAAAAAHDWM72Nca7lFo26RIjHGpnqU_S5"></div>
+            <div
+            className="w-full max-w-full overflow-hidden"
+            style={{
+              transform: "scale(0.9)",
+              transformOrigin: "0 0"
+            }}
+            >
+              <div className="g-recaptcha" data-sitekey="6LdifkIrAAAAANu1cacXyIo9mK355fkdeXOkMr28"></div>
+            </div>
           )}
+
+          </div>
+
+
 
           {/* Submit Button */}
           <div>
             <button
               type="submit"
               disabled={loading}
-              className="w-full bg-[#fb5607] transition-colors text-white py-2 px-4 rounded-md font-semibold disabled:opacity-50"
+              className="w-full bg-[#fb5607] hover:bg-[#e14e05] transition-colors text-white py-2 px-4 rounded-md font-semibold disabled:opacity-50"
             >
               {loading ? "Sending..." : "Send Message"}
             </button>
