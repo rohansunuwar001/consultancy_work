@@ -25,7 +25,7 @@ const CounsellingProcess = dynamic(
 
 const CareerCounselling = () => {
   return (
-    <div>
+    <div className="pb-[5em] sm:pb-[8em]">
       <Hero />
       <WhyChooseCounselling />
       <Services />

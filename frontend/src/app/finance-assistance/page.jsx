@@ -30,7 +30,7 @@ const SuccessStories = dynamic(() => import("./_components/SuccessStories"), {
 
 const FinanceAssistance = () => {
   return (
-    <div>
+    <div className="pb-[4em] sm:pb-[8em]">
       <Hero />
       <Comprehensive />
       <AssistanceProcess />

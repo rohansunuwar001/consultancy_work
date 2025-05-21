@@ -93,7 +93,7 @@ function VisaProcess() {
         </div>
       </div>
 
-      <div>
+      <div className="pb-[7em] md:pb-[10em]">
         <TitleDesc
           title="Student Success Stories"
           description="Hear from students who achieved their dreams with our help"

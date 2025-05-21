@@ -89,7 +89,7 @@ function AdmissionGuidance() {
           title="Why Students Choose Us"
           description="Join thousands of successful students who achieved their academic dreams with us"
         />
-        <div className="grid grid-cols-1 grid-rows-1 gap-2 px-[5em] md:grid-cols-2 md:grid-rows-1 lg:grid-cols-3 lg:grid-rows-1">
+        <div className="grid grid-cols-1 grid-rows-3 gap-2 px-[5em] lg:grid-cols-3 lg:grid-rows-1">
           {admissionReasons.map((item, index) => (
             <Information
               key={index}

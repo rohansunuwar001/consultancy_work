@@ -66,7 +66,7 @@ function Footer() {
           <hr className="mx-auto my-[1em] w-[90%] opacity-50 md:hidden" />
           <div className="flex flex-col items-center gap-2 p-[1rem]">
             <p className="font-semibold md:text-[1.5rem]">Get In Touch</p>
-            <div className="mx-auto mt-[1em] flex flex-col text-center text-[1rem] md:text-start">
+            <div className="mx-auto mt-[1em] flex flex-col gap-2 text-center text-[1rem] md:text-start">
               <div className="flex items-center justify-center gap-2 md:w-fit">
                 <Phone className="size-5" />
                 <p>Phone</p>
