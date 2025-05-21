@@ -96,7 +96,7 @@ function page() {
         </div>
       </div>
 
-      <div className="flex flex-col items-center pb-20 sm:pb-40">
+      <div className="bg-background flex flex-col items-center pb-20 sm:pb-40">
         <TitleDesc
           title="Need Help Applying?"
           description="Our experienced consultants are ready to guide you through every step of your journey to studying in the USA. From university selection to visa application, we've got you covered."

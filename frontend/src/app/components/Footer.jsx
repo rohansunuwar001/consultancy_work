@@ -80,8 +80,8 @@ function Footer() {
               </div>
             </div>
           </div>
-          <hr className="mx-auto my-[1em] w-[95%] opacity-20" />
         </div>
+        <hr className="mx-auto my-[1em] w-[95%] opacity-20" />
 
         <div className="flex items-center justify-center p-[0.875rem] text-[0.75rem] font-medium md:p-[1.5rem] md:text-[1rem]">
           <Copyright /> <p> {date} | ALL RIGHTS RESERVED BY UNIVERQUEST</p>
