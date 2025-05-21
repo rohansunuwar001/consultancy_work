@@ -43,7 +43,7 @@ const SuccessStories = () => {
     },
   ];
   return (
-    <div>
+    <div className="border-1 border-amber-600 pb-[100rem]">
       <GalleryTitle title={title} description={description} />
       <SuccessStory1 story={story} />
     </div>
