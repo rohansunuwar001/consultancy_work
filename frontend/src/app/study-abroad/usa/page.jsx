@@ -73,12 +73,12 @@ function page() {
           })}
         </div>
       </div>
-      <div className="grid grid-cols-3 p-8">
+      <div className="flex flex-col p-8 lg:grid lg:grid-cols-3">
         <div>
           <AboutCourse aboutCourse={whatYouNeed} />
           <p className="pl-5">{whatYouNeed.description}</p>
         </div>
-        <div className="col-span-2 rounded-2xl shadow-2xl">
+        <div className="rounded-2xl shadow-2xl lg:col-span-2">
           <div className="mx-auto overflow-hidden rounded-lg bg-white p-6">
             <div className="space-y-10">
               {whatYouNeedForIelts.map((item, index) => {
@@ -96,20 +96,18 @@ function page() {
         </div>
       </div>
 
-      <div className="bg-background flex flex-col items-center border">
+      <div className="flex flex-col items-center bg-black">
         <TitleDesc
           title="Need Help Applying?"
-          description="Our experienced consultants are ready to guide you through every step of your journey
-          to studying in the USA. From university selection to visa application, we've got you
-          covered."
+          description="Our experienced consultants are ready to guide you through every step of your journey to studying in the USA. From university selection to visa application, we've got you covered."
         />
         <Buttons text="Talk to a consultant" />
-        <div className="mt-10 grid h-auto w-[90%] grid-cols-3 grid-rows-3 gap-10 border sm:grid-cols-3 sm:grid-rows-1 md:w-[70%]">
+        <div className="mt-10 grid h-auto w-[90%] grid-cols-1 grid-rows-3 gap-10 sm:grid-cols-3 sm:grid-rows-1 md:w-[70%]">
           {contactInformation.map((item, index) => {
             return (
               <div
                 key={index}
-                className="flex flex-col items-center justify-center rounded-2xl shadow-2xl sm:p-6"
+                className="flex flex-col items-center justify-center rounded-2xl shadow-xl sm:p-6"
               >
                 <Image
                   alt="image"
