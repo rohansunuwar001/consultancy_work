@@ -114,7 +114,7 @@ function Page() {
         />
         <Buttons text="Talk to a consultant" />
 
-        <div className="mt-10 grid h-auto w-[90%] grid-cols-1 grid-rows-3 gap-10 sm:grid-cols-3 sm:grid-rows-1 md:w-[70%]">
+        <div className="mt-10 grid h-auto w-[90%] grid-cols-1 grid-rows-3 gap-10 pb-5 sm:grid-cols-3 sm:grid-rows-1 sm:pb-8 md:w-[70%]">
           {contactInformation.map((item, index) => (
             <div
               key={index}
