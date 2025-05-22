@@ -44,7 +44,7 @@ const BlogCard = ({
         </div>
         <button
           onClick={handleClick}
-          className="bg-primary hover:text-primary hover:border-primary mx-auto mt-3 flex w-full cursor-pointer items-center justify-center gap-1 border px-5 py-3 text-sm font-medium text-white transition-colors hover:border hover:bg-white"
+          className="bg-primary hover:text-primary hover:border-primary mx-auto mt-3 flex w-full cursor-pointer items-center justify-center gap-1 rounded-md border px-5 py-3 text-sm font-medium text-white transition-colors hover:border hover:bg-white"
         >
           {readTime}
           <ArrowRight className="h-4 w-4" />

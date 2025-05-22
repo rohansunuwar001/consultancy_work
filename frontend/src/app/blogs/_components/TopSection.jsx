@@ -4,7 +4,7 @@ import FeaturePost from "./FeaturePost";
 
 function TopSection() {
   return (
-    <div className="space-y-4 p-10">
+    <div className="space-y-4 p-2 sm:p-10">
       <FeaturePost />
       <Feature />
     </div>

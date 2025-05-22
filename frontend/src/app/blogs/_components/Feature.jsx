@@ -12,7 +12,7 @@ function Feature() {
         width={1200}
         height={800}
       />
-      <div className="self-start border p-8 lg:col-span-2">
+      <div className="self-start p-2 sm:p-8 lg:col-span-2">
         <p className="bg-primary rounded-md p-4 text-center font-semibold text-white">
           Insights for Your Educational Journey
         </p>
