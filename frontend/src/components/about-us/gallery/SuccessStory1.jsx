@@ -53,45 +53,46 @@ const SuccessStory1 = ({ story }) => {
       </div>
 
       {/* Modal Section */}
- {selectedStory && (
-  <div
-    role="dialog"
-    aria-modal="true"
-    className="fixed inset-0 xl:inset-x-70 xl:inset-y-3 bg-[#353535] flex justify-center items-center z-50 px-4 md:px-6 xl:px-18 py-6"
-  >
-    {/* Close Button */}
-    <button
-      aria-label="Close Modal"
-      onClick={() => setSelectedStory(null)}
-      className="absolute top-4 right-4 text-white hover:scale-110 transition-transform z-50"
-    >
-      <Image src="/close.png" height={24} width={24} alt="Close" />
-    </button>
+      {selectedStory && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          className="fixed  h-[100dvh] lg:h-[89dvh] inset-0 lg:inset-x-45 lg:inset-y-20 bg-[#353535] bg-opacity-90 flex justify-center items-center z-50 px-4 md:px-6 xl:px-18 py-10"
+        >
+          {/* Close Button */}
+          <button
+            aria-label="Close Modal"
+            onClick={() => setSelectedStory(null)}
+            className="absolute top-20 lg:top-5  right-6 text-white hover:scale-110 transition-transform z-50"
+          >
+            <Image src="/close.png" height={24} width={24} alt="Close" />
+          </button>
 
-    {/* Modal Content */}
-    <div className="bg-[#FB5607CC] rounded-2xl w-full max-w-5xl max-h-[90vh] overflow-y-auto relative shadow-lg">
-      {/* Image Section */}
-      <div className="relative w-full h-[200px] sm:h-[300px] md:h-[400px] lg:h-[600px]">
-        <Image
-          src={selectedStory.image}
-          alt={selectedStory.title}
-          fill
-          className="object-cover rounded-t-2xl"
-        />
-      </div>
+          {/* Modal Content */}
+          <div className="bg-[#FB5607] rounded-2xl w-full max-w-5xl max-h-[90vh] overflow-y-auto shadow-lg">
+            {/* Image Section */}
+            <div className="relative w-full h-[200px] sm:h-[300px] md:h-[400px] lg:h-[500px]">
+              <Image
+                src={selectedStory.image}
+                alt={selectedStory.title}
+                fill
+                className="object-cover max-w-full rounded-t-2xl"
+              />
+            </div>
 
-      {/* Text Content */}
-      <div className="p-4 sm:p-6 md:p-8 text-center">
-        <h2 className="text-xl sm:text-2xl md:text-3xl font-semibold text-[#353535] font-montserrat">
-          {selectedStory.title}
-        </h2>
-        <p className="mt-4 text-sm sm:text-base md:text-lg text-[#555] font-outfit">
-          {selectedStory.description}
-        </p>
-      </div>
-    </div>
-  </div>
-)}
+            {/* Text Content */}
+            <div className="p-4 sm:p-6 md:p-8 text-center bg-white rounded-b-2xl">
+              <h2 className="text-xl sm:text-2xl md:text-3xl font-semibold text-[#353535] font-montserrat">
+                {selectedStory.title}
+              </h2>
+              <p className="mt-4 text-sm sm:text-base md:text-lg text-[#555] font-outfit">
+                {selectedStory.description}
+              </p>
+            </div>
+          </div>
+        </div>
+      )}
+
 
 
 
