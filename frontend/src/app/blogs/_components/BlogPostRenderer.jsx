@@ -1,5 +1,10 @@
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { Outfit } from "next/font/google";
+const outfit = Outfit({
+  variable: "--font-outfit",
+  subsets: ["latin"],
+});
 
 const BlogPostRenderer = ({ markdownContent }) => {
   if (!markdownContent) {
@@ -11,7 +16,7 @@ const BlogPostRenderer = ({ markdownContent }) => {
   }
 
   return (
-    <main className="p container mx-auto px-4 pt-8 pb-30">
+    <main className={`container mx-auto px-4 pt-8 pb-30 ${outfit.className}`}>
       <ReactMarkdown
         remarkPlugins={[remarkGfm]}
         components={{
@@ -41,7 +46,7 @@ const BlogPostRenderer = ({ markdownContent }) => {
           ),
           li: ({ node, ...props }) => <li className="mb-1" {...props} />,
           a: ({ node, ...props }) => (
-            <a className="text-blue-600 hover:underline" {...props} />
+            <a className="text-primary hover:underline" {...props} />
           ),
           img: ({ node, ...props }) => (
             <img
