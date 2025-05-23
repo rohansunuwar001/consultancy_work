@@ -1,13 +1,55 @@
 "use client";
 import { useState } from "react";
 import TitleDesc from "../common/TitleDesc";
+import emailjs from '@emailjs/browser';
 
 const Newsletter = () => {
-  const [email, setEmail] = useState("");
+  const [formData, setFormData] = useState({
+    email: "",
+    dateandtime: ""
+  });
+
+  const [loading, setLoading] = useState(false);
+
+
+  const handleChange = (e) => {
+    setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
+  };
+
+
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    alert("Email submitted:", email);
+
+    setLoading(true);
+    const currentDateTime = new Date().toLocaleString();
+
+    const dataToSend = {
+      ...formData,
+      timeanddate: currentDateTime,
+    };
+
+    emailjs
+      .send(
+        "service_7l13nso",
+        "template_t7ef1sf",
+        dataToSend,
+        "GrZ58_cLqSNmMdzZK"
+      )
+      .then(
+        () => {
+          alert("Message sent successfully!");
+          setLoading(false);
+          setFormData({
+            email: "",
+            timeanddate: "",
+          });
+        },
+        () => {
+          setLoading(false);
+          alert("Failed to send message, please try again.");
+        }
+      );
   };
 
   return (
@@ -28,18 +70,22 @@ const Newsletter = () => {
           <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
             <input
               type="email"
+              name="email"
               placeholder="Enter Your Email Here!"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
+              value={formData.email}
+              onChange={handleChange}
               className="focus:border-primary w-full rounded-md border border-gray-300 px-4 py-2 focus:outline-none sm:w-96"
               required
             />
             <button
               type="submit"
-              className="bg-primary hover:text-primary cursor-pointer rounded-md border px-8 py-2 font-semibold text-white transition-all hover:bg-transparent"
+              disabled={loading}
+              className={`${loading ? 'opacity-60 cursor-not-allowed' : 'hover:text-primary hover:bg-transparent'
+                } bg-primary rounded-md border px-8 py-2 font-semibold text-white transition-all`}
             >
-              Join Us
+              {loading ? "Submitting..." : "Join Us"}
             </button>
+
           </div>
         </form>
 

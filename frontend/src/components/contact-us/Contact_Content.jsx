@@ -1,8 +1,29 @@
+"use client"
 import React from "react";
-import ContactandJoinComm from "../common/ContactandJoinComm";
-import ContactandJoinDes from "../common/ContactandJoinDes";
-import ContactandJoinDetails from "../common/ContactandJoinDetails";
-import FormSection from "./FormSection";
+import dynamic from "next/dynamic";
+import Loading from "@/app/loading";
+
+const ContactandJoinComm = dynamic(() => import("@/components/common/ContactandJoinComm")
+  , {
+    loading: () => <Loading />
+  })
+
+const ContactandJoinDes = dynamic(() => import("@/components/common/ContactandJoinDes"), {
+  loading: () => <Loading />
+}
+)
+
+const ContactandJoinDetails = dynamic(() => import("@/components/common/ContactandJoinDetails"), {
+  loading: () => <Loading />
+}
+)
+
+
+const FormSection = dynamic((params) => import('@/components/contact-us/FormSection'),
+  {
+    loading: () => <Loading />
+  }
+)
 
 const Contact_Content = () => {
   const title = `“ Connect With Our Team”`;

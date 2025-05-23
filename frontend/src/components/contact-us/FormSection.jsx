@@ -46,10 +46,10 @@ const FormSection = () => {
 
     emailjs
       .send(
-        "service_xgeecyn",
-        "template_nqbk0xk",
+        "service_7l13nso",
+        "template_t7ef1sf",
         dataToSend,
-        "BMG0TJsnL5hoh9nKD"
+        "GrZ58_cLqSNmMdzZK"
       )
       .then(
         () => {

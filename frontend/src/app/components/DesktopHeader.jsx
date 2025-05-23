@@ -19,7 +19,9 @@ function DesktopHeader() {
         </nav>
       </div>
       <div className="z-50 col-span-1 flex items-center justify-center sm:col-span-2">
+        <Link href="/joinus" >
         <Buttons text="JOIN US" />
+        </Link>
       </div>
     </header>
   );
