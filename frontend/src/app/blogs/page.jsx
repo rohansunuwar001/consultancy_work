@@ -1,7 +1,14 @@
-import MoreArticles from "./_components/MoreArticles";
-import TopSection from "./_components/TopSection";
+import dynamic from "next/dynamic";
+import Loading from "../loading";
 
-function page() {
+const MoreArticles = dynamic(() => import("./_components/MoreArticles"), {
+  loading: () => <Loading />,
+});
+const TopSection = dynamic(() => import("./_components/TopSection"), {
+  loading: () => <Loading />,
+});
+
+function Page() {
   return (
     <div>
       <TopSection />
@@ -10,4 +17,4 @@ function page() {
   );
 }
 
-export default page;
+export default Page;
