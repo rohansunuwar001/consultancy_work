@@ -1,31 +1,17 @@
+// src/app/blogs/[blogId]/page.jsx
+
 import fs from "fs";
 import path from "path";
-import BlogPostRenderer from "../_components/BlogPostRenderer";
 import matter from "gray-matter";
+import BlogPostRenderer from "../_components/BlogPostRenderer";
 
-export async function generateStaticParams() {
-  console.log("-------------", __dirname);
-  const markdownDirectory = path.join(process.cwd(), "src/app/blogs/_blogsmd");
-  const filenames = fs.readdirSync(markdownDirectory);
-
-  // Map filenames to slug objects
-  // Each object in the array should match the dynamic segment name
-  const slugs = filenames.map((filename) => ({
-    blogId: filename.replace(/\.md$/, ""), // Remove .md extension to get the slug
-  }));
-
-  console.log("Generated static params (slugs):", slugs); // For debugging during build
-  return slugs;
-}
-
+// ✅ Server Component — runs only on the server
 const BlogPage = async ({ params }) => {
-  // Removed 'async function' from here, assuming it's already an async component
-  // FIX: Do NOT await params. Access its properties directly.
-  const { blogId } = params; // Correct way to access the slug
+  const { blogId } = await params;
+  console.log("------------", __dirname, "------------");
 
-  // Read the specific Markdown file based on the numerical slug
-  const markdownDirectory = path.join(process.cwd(), `src/app/blogs/_blogsmd`);
-  const filePath = path.join(markdownDirectory, `${blogId}.md`); // Use blogId for file path
+  const markdownDirectory = path.join(process.cwd(), "src/app/blogs/_blogsmd");
+  const filePath = path.join(markdownDirectory, `${blogId}.md`);
 
   let markdownContent = "";
   try {
