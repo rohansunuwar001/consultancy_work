@@ -7,7 +7,7 @@ function NotFound() {
         This page could not be found :(
       </h1>
       <Link href="/" className="inline-block">
-        Go back home
+        Go back home &rarr;
       </Link>
     </main>
   );
